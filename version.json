@@ -1,0 +1,10 @@
+{
+  "version": "1.2.1",
+  "versionCode": 4,
+  "url": "https://aka.doubaocdn.com/s/oUxoCbDEaP",
+  "size": 22286719,
+  "sha256": "b39ddcbf8be29c3afa60130106804695ed852ce1c3c7eef5db72d2525eb3754c",
+  "notes": "v1.2.1 更新：\n1) 95 道西餐简介/做法/用料全部改为中文（可在详情页展开英文原文）\n2) 修复「检查更新失败」：改为双更新源自动切换，网络异常不再误报\n3) 下载完成后自动校验文件大小与 SHA-256，校验不过自动删除重下",
+  "pubDate": "2026-12-12",
+  "minAndroid": 23
+}
