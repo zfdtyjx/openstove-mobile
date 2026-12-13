@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "versionCode": 6,
-  "url": "https://aka.doubaocdn.com/s/zzwvOMTcqx",
-  "size": 40840655,
-  "sha256": "f755a3d6865af5cfe1c33c81e9899750aa7f2b66230a98733439aa0ad44af247",
-  "notes": "修复中餐列表不显示：改成分批渲染（每屏 48 张，滑到底自动续），卡片改用 480px 缩略图，图片加载失败自动退成首字渐变卡，不再出现整片空白。",
+  "version": "1.3.3",
+  "versionCode": 8,
+  "url": "https://aka.doubaocdn.com/s/63VjyoYwTU",
+  "size": 40844751,
+  "sha256": "e685449e7cbdeac1d39b05975e76ffd825373c37c1a3b7cb2c3454110cc81641",
+  "notes": "检查更新改成应用内下载窗口：百分比、已下载/总大小、实时速率、可取消；下载完自动校验大小与 SHA-256 再拉起安装。中餐列表改为滑到哪自动续到哪。",
   "minAndroid": 23
 }
