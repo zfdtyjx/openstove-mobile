@@ -1,9 +1,8 @@
 {
-  "version": "1.4.0",
-  "versionCode": 9,
-  "url": "https://aka.doubaocdn.com/s/p6uBekQLVw",
+  "versionCode": 10,
+  "versionName": "1.4.1",
+  "url": "https://aka.doubaocdn.com/s/c81mMyF9t0",
   "size": 40852943,
-  "sha256": "85f4b0ed28b474649e5111d2bf647a90de1826851e848959f69469000069fda7",
-  "notes": "首屏 48 道菜预烤进页面：脚本挂掉也能看到菜。计时改成系统闹钟：锁屏照响、闹钟音量拉满、全屏大按钮。页面出错会把错误直接显示在屏上。关于页显示 WebView 内核版本，方便定位。",
-  "minAndroid": 23
+  "sha256": "1584fcfe341f0d99857b2116cfd7f5ce865c2a8b1f8ee6576282a190219ab2b2",
+  "notes": "修复：开始计时就响铃的问题。计时中的常驻通知改用静音通道，闹铃只在到点时响。"
 }
