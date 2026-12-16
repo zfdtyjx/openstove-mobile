@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.1",
-  "url": "https://aka.doubaocdn.com/s/c81mMyF9t0",
-  "size": 40852943,
-  "sha256": "1584fcfe341f0d99857b2116cfd7f5ce865c2a8b1f8ee6576282a190219ab2b2",
-  "notes": "修复：开始计时就响铃的问题。计时中的常驻通知改用静音通道，闹铃只在到点时响。"
+  "versionCode": 11,
+  "versionName": "1.5.0",
+  "url": "https://aka.doubaocdn.com/s/znkQ79jQCL",
+  "size": 80257103,
+  "sha256": "2687266b026dcfcfb15b5996187fc8b6e8ea31c48491f34ee0af9aa31ec7310f",
+  "notes": "合并采集菜谱：全库 1437 道、25 个菜系（中餐 460 / 日式 588 / 西餐 95 / 英式 57 / 越式 41 / 泰式 37 等）。顶部菜系筛选按国家菜系分类，图片随包离线可用。"
 }
