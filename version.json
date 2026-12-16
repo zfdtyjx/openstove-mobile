@@ -1,8 +1,9 @@
 {
+  "version": "1.5.0",
   "versionCode": 11,
   "versionName": "1.5.0",
-  "url": "https://aka.doubaocdn.com/s/znkQ79jQCL",
+  "url": "https://aka.doubaocdn.com/s/XdYKvy1B3i",
   "size": 80257103,
-  "sha256": "2687266b026dcfcfb15b5996187fc8b6e8ea31c48491f34ee0af9aa31ec7310f",
+  "sha256": "c6136522e15a480f2983ad3fafc48d823c12209fc58d85fe64f42323bcc22fa4",
   "notes": "合并采集菜谱：全库 1437 道、25 个菜系（中餐 460 / 日式 588 / 西餐 95 / 英式 57 / 越式 41 / 泰式 37 等）。顶部菜系筛选按国家菜系分类，图片随包离线可用。"
 }
