@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "versionCode": 11,
-  "versionName": "1.5.0",
-  "url": "https://aka.doubaocdn.com/s/Z0vIPckUim",
-  "size": 80257103,
-  "sha256": "232ed37783949291cf29a01e626a4be3f0586c84e471a3672f132f03dba88b8b",
-  "notes": "合并采集菜谱：全库 1437 道、25 个菜系（中餐 460 / 日式 588 / 西餐 95 / 英式 57 / 越式 41 / 泰式 37 等）。顶部菜系筛选按国家菜系分类，图片随包离线可用。"
+  "version": "1.6.0",
+  "versionCode": 12,
+  "versionName": "1.6.0",
+  "url": "https://aka.doubaocdn.com/s/X1ecyLtpFS",
+  "size": 80912463,
+  "sha256": "ce615cb83f6b13709dcfed24c60d480c856f7ad20edfe6ff1bcd56c462a94a11",
+  "notes": "全库菜谱译为简体中文：日式、英式、泰式、越式共 910 道采集菜谱的菜名、用料、做法全部机翻为中文，详情页不再显示外语原文；修复越式菜谱解析并补齐用料步骤。"
 }
