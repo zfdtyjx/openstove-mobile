@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "versionCode": 12,
-  "versionName": "1.6.0",
-  "url": "https://aka.doubaocdn.com/s/X1ecyLtpFS",
-  "size": 80912463,
-  "sha256": "ce615cb83f6b13709dcfed24c60d480c856f7ad20edfe6ff1bcd56c462a94a11",
-  "notes": "全库菜谱译为简体中文：日式、英式、泰式、越式共 910 道采集菜谱的菜名、用料、做法全部机翻为中文，详情页不再显示外语原文；修复越式菜谱解析并补齐用料步骤。"
+  "version": "1.7.0",
+  "versionCode": 13,
+  "versionName": "1.7.0",
+  "url": "https://aka.doubaocdn.com/s/AJ0pBUcqk6",
+  "size": 80949327,
+  "sha256": "b1643e304dc71a5cae019953c37b5852d9908813c42f4ebcfaa202f4596c69c1",
+  "notes": "新增「抖音热门食谱」分类：首批 10 道抖音大V（美食作家王刚、老饭骨、小高姐的魔法调料）视频整理的菜谱，卡片和详情标注大V作者；12-17新增的19道外语菜谱已全部翻译为简体中文；全库菜谱1473道。"
 }
