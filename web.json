@@ -1,1 +1,13 @@
-{"webVersion":"1.7.5","minAppVersion":"1.7.3","baselineVersion":"1.7.4","notes":"世界美食新增国家分类（33 国，点国家可筛）；中餐新增菜系标签（川菜/粤菜/湘菜/东北菜/西北菜等，可与 10 类细分叠加筛选）","totalSize":6597432,"files":[{"path":"app.css","size":14700,"sha256":"eff659cc0627e47d06a87800e4c9293d470a7787795a97f924e211619e782140","url":"https://aka.doubaocdn.com/s/qpYta2VwSz"},{"path":"app.js","size":32860,"sha256":"739199cca51bf18a98f95bb7bd1fa133e6961d10b394761883bdddf7e74dbdc3","url":"https://aka.doubaocdn.com/s/0HFrICKb1s"},{"path":"data.js","size":6527862,"sha256":"3117ec2b4f4ab61df5b7bb9ab77110b515ce9601d24813a28425dccbb8722c42","url":"https://aka.doubaocdn.com/s/1zVbaWAulN"},{"path":"index.html","size":22010,"sha256":"6584ea9da692a9dfa63282df39e209cd0d26fa5e9b1f0575f04942dd7c8d7f81","url":"https://aka.doubaocdn.com/s/vx97X54Drz"}],"delete":[]}
+{
+  "webVersion": "1.7.6",
+  "minAppVersion": "1.7.3",
+  "baselineVersion": "1.7.5",
+  "notes": "修复中餐→主食等二级筛选后列表可能空白的问题；无结果时给出提示并可一键清除全部筛选；换菜系自动清掉旧标签筛选",
+  "totalSize": 6584805,
+  "files": [
+    {"path": "app.js", "size": 34933, "sha256": "45ac76899b8415ac1e802853bec00592bf8bba20558af56c9d1d51fa97cb9a2c", "url": "https://aka.doubaocdn.com/s/1l6YwhUHcH"},
+    {"path": "data.js", "size": 6527862, "sha256": "27ff22d89cbc7068708ed6a06d4971b5a51ef1b5314b39f134b1a05fba6f3a80", "url": "https://aka.doubaocdn.com/s/UQtZV5YtRy"},
+    {"path": "index.html", "size": 22010, "sha256": "546eff8be2532ed7a6487e910af5aee091becfc4ee05ff13e1f6ff42af30b5b2", "url": "https://aka.doubaocdn.com/s/zlZ22YS0tU"}
+  ],
+  "delete": []
+}
