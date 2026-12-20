@@ -1,9 +1,9 @@
 {
-  "version": "1.7.14",
-  "versionCode": 31,
-  "versionName": "1.7.14",
-  "url": "https://aka.doubaocdn.com/s/Nrn7qVuLcA",
-  "size": 88780147,
-  "sha256": "3daf7c84b3cfa8dae74c441e7ccfb90f8a3fcfb5433e46ba7a423adfda465513",
-  "notes": "轻量更新改为最多 6 路并行下载，大文件与图片同时下，失败自动续传重试，下载更快。"
+  "version": "1.7.15",
+  "versionCode": 32,
+  "versionName": "1.7.15",
+  "url": "https://aka.doubaocdn.com/s/LMMEGI63rx",
+  "size": 89428175,
+  "sha256": "116d5f74b660e6509c8103da1d841d7316364d13eafffed7709a9eef496b698f",
+  "notes": "新增抖音热门食谱 10 道：清蒸鲈鱼、酱牛肉、新疆羊肉手抓饭、辣椒炒肉、春卷皮、松饼、土豆炖牛肉、番茄炖牛腩、爆炒嫩猪肝、蒜苗回锅肉，配图均为无人物菜品图。"
 }
