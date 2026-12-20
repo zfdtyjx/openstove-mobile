@@ -1,9 +1,9 @@
 {
-  "version": "1.7.13",
-  "versionCode": 30,
-  "versionName": "1.7.13",
-  "url": "https://aka.doubaocdn.com/s/fRG1Oqs8wq",
+  "version": "1.7.14",
+  "versionCode": 31,
+  "versionName": "1.7.14",
+  "url": "https://aka.doubaocdn.com/s/Nrn7qVuLcA",
   "size": 88780147,
-  "sha256": "30dd4cf5364e8ce6fb5730a626021de36d252d95fcab7f132cd7821c683383b4",
-  "notes": "抖音热门食谱中 44 道带大V本人出镜的封面全部替换为无人物菜品图；同步补齐 12-20 新增 18 道菜谱配图，全库 1611 道无图 0。"
+  "sha256": "3daf7c84b3cfa8dae74c441e7ccfb90f8a3fcfb5433e46ba7a423adfda465513",
+  "notes": "轻量更新改为最多 6 路并行下载，大文件与图片同时下，失败自动续传重试，下载更快。"
 }
