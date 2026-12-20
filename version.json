@@ -1,9 +1,9 @@
 {
-  "version": "1.7.12",
-  "versionCode": 29,
-  "versionName": "1.7.12",
-  "url": "https://aka.doubaocdn.com/s/xLp24ceBhH",
-  "size": 87070567,
-  "sha256": "4e675cad5915ff817253585cdbfb76579f80f60f74617ebb04cce85aa36fa897",
-  "notes": "抖音热门食谱 68 道配图统一换成原作者视频封面；全库 1593 道全部有配图（中餐 494、世界美食 1031、抖音热门食谱 68）。"
+  "version": "1.7.13",
+  "versionCode": 30,
+  "versionName": "1.7.13",
+  "url": "https://aka.doubaocdn.com/s/fRG1Oqs8wq",
+  "size": 88780147,
+  "sha256": "30dd4cf5364e8ce6fb5730a626021de36d252d95fcab7f132cd7821c683383b4",
+  "notes": "抖音热门食谱中 44 道带大V本人出镜的封面全部替换为无人物菜品图；同步补齐 12-20 新增 18 道菜谱配图，全库 1611 道无图 0。"
 }
