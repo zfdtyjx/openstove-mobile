@@ -1,9 +1,9 @@
 {
-  "version": "1.7.21",
-  "versionCode": 38,
-  "versionName": "1.7.21",
-  "url": "https://aka.doubaocdn.com/s/82e66lhaUh",
+  "version": "1.7.22",
+  "versionCode": 39,
+  "versionName": "1.7.22",
+  "url": "https://aka.doubaocdn.com/s/3aGfBTH15S",
   "size": 91114899,
-  "sha256": "e5c3142fee9464c17eddc73748005145ad57d87b797f013d78135a2fc045a17c",
-  "notes": "更新逻辑改为始终一次直达最新版本：会跳过中间版本，不会先更到旧版再让你更一次；轻量内容更新仅在与当前内容版本基线完全匹配时提供，旧版本会自动走最新完整安装包。"
+  "sha256": "2a2cc46fae509c5a8cb66991a0d82fd77a14abceb9fc7811e7be97a90d141d5c",
+  "notes": "天气从主界面大卡片缩成顶栏图标，放在收藏旁边，点图标查看当前天气详情；定位改为直接请求系统位置权限，不再提供手动选城市，权限被拒时可一键去设置开启；首次启动无天气缓存时自动请求定位。"
 }
