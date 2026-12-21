@@ -1,1 +1,10 @@
-{"webVersion":"1.7.20","minAppVersion":"1.7.16","baselineVersion":"1.7.18","notes":"新增天气推荐、首次过敏源忌口设置、厨房已有食材与采买清单","totalSize":7136256,"files":[{"path":"app.css","size":23846,"sha256":"987ac8937f685a6f37e78dbb2652e417fc1f3bc896217a32bef8384d181c419b","url":"https://aka.doubaocdn.com/s/fNXj96P5VG"},{"path":"app.js","size":101075,"sha256":"cfe15fddbb2e5336d15e18c74f951649875cb3349a91c143756a7486032360c7","url":"https://aka.doubaocdn.com/s/oCPLceakU4"},{"path":"data.js","size":6986210,"sha256":"a72ea81a7fd92f0a7c58987f16e18730667f91046346bbd41ed509f491bc11f2","url":"https://aka.doubaocdn.com/s/OAdVUheceO"},{"path":"index.html","size":25125,"sha256":"9671059c861f7705998a603cf0911dc20a563b3c8f893f834212e987142df6dd","url":"https://aka.doubaocdn.com/s/gvPuEi60MW"}],"delete":[],"bundles":[{"path":"web-bundle-1.7.20.zip","size":2003997,"sha256":"0ef94eace7e5225815d23d019ebd90ffdb7192d3cc10f894194c299860c46e7c","url":"https://aka.doubaocdn.com/s/NkhOlI6cU6","all":true,"files":["app.css","app.js","data.js","index.html"]}]}
+{
+  "webVersion": "1.7.21",
+  "minAppVersion": "1.7.21",
+  "baselineVersion": "1.7.21",
+  "notes": "本版本请直接更新到最新完整安装包，跳过中间版本",
+  "totalSize": 0,
+  "files": [],
+  "delete": [],
+  "bundles": []
+}
