@@ -1,9 +1,9 @@
 {
-  "version": "1.7.17",
-  "versionCode": 34,
-  "versionName": "1.7.17",
-  "url": "https://aka.doubaocdn.com/s/nNt4vWqtdm",
+  "version": "1.7.18",
+  "versionCode": 35,
+  "versionName": "1.7.18",
+  "url": "https://aka.doubaocdn.com/s/VKXA9rEiZs",
   "size": 91090323,
-  "sha256": "9c92a2e0f7fd549333d611c641baccf97a76d160e222ace95c69645bbd9cc58e",
-  "notes": "修复移动数据下检查更新问题：6个更新源并行请求，自动取版本号最高的结果，去掉失效镜像并延长超时；检查失败时显示当前网络（WiFi/移动数据/未联网）和具体错误，并可直接打开开锅的联网权限设置。软件本身不限制必须连 WiFi，移动数据也可检查和下载更新。"
+  "sha256": "f9e15221b7bc88c8bb23a8600271a6e3f0a7e765885d8209b80fdef5f5cc41e8",
+  "notes": "优化轻量更新下载：以后内容更新把所有改动文件合并成一个压缩包，只走1个连接下载后再解压，不再一张张下载WebP；data.js也从6.66MB压到约1.87MB，更新明显更快。"
 }
