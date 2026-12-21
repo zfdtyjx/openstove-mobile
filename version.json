@@ -1,9 +1,9 @@
 {
-  "version": "1.7.18",
-  "versionCode": 35,
-  "versionName": "1.7.18",
-  "url": "https://aka.doubaocdn.com/s/VKXA9rEiZs",
-  "size": 91090323,
-  "sha256": "f9e15221b7bc88c8bb23a8600271a6e3f0a7e765885d8209b80fdef5f5cc41e8",
-  "notes": "优化轻量更新下载：以后内容更新把所有改动文件合并成一个压缩包，只走1个连接下载后再解压，不再一张张下载WebP；data.js也从6.66MB压到约1.87MB，更新明显更快。"
+  "version": "1.7.20",
+  "versionCode": 37,
+  "versionName": "1.7.20",
+  "url": "https://aka.doubaocdn.com/s/B7UEV1CW03",
+  "size": 91114899,
+  "sha256": "394cbc3ac5f110667f0a0bc351169cc03529cadbf98a6c15f520ad27b60ca657",
+  "notes": "新增定位+当前天气和按天气推荐；首次进入必选过敏源/忌口/辣度上限，全 App 自动排除并标记每道菜的菜品情况（辣度、过敏源、忌口、可去/可替换）；底部收藏改为厨房：已有食材自动给保存方法与常规保质期、到期提醒、按库存推荐、一键生成自动扣库存、缺少食材一键生成采买清单。"
 }
