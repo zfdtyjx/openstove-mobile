@@ -1,10 +1,15 @@
 {
   "webVersion": "1.7.22",
-  "minAppVersion": "1.7.22",
-  "baselineVersion": "1.7.22",
-  "notes": "本版本请直接更新到最新完整安装包，跳过中间版本",
-  "totalSize": 0,
-  "files": [],
+  "minAppVersion": "1.7.21",
+  "baselineVersion": "1.7.21",
+  "notes": "天气改为顶栏图标并放在收藏旁边，点击可看当前天气；定位改为直接请求系统位置权限，不再手动选城市",
+  "totalSize": 7138508,
+  "files": [
+    {"path": "app.css", "size": 24452, "sha256": "da23b96f88c777fcc521ab83fed08373cd268127b2b722f595a228bcf5cf34a6", "url": "https://aka.doubaocdn.com/s/i6G5ubyYLU"},
+    {"path": "app.js", "size": 103103, "sha256": "dc08787cf8a68a7945bf076a8eec32aca9c4db8305a9db37e3925e2171f7d97c", "url": "https://aka.doubaocdn.com/s/cEl7YziZFc"},
+    {"path": "data.js", "size": 6986210, "sha256": "1c39aef55cbb8144ae12c38eda03ecbc93d2006a27f098a8db2c44c84084a66b", "url": "https://aka.doubaocdn.com/s/iryJypZLN2"},
+    {"path": "index.html", "size": 24743, "sha256": "4b33b7463d549aeec3184eef5283ade0c23bca804dd13a2e9888ef2b11692b73", "url": "https://aka.doubaocdn.com/s/AUjmvkLS0j"}
+  ],
   "delete": [],
-  "bundles": []
+  "bundles": [{"path": "web-bundle-1.7.22.zip", "size": 2004349, "sha256": "210a13d120ffce6928c12c83c271fabdd9e4331b2f4bdcd192d8e991c295cdd8", "url": "https://aka.doubaocdn.com/s/l6tobVvMcN", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}]
 }
