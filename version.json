@@ -2,8 +2,8 @@
   "version": "1.7.17",
   "versionCode": 34,
   "versionName": "1.7.17",
-  "url": "https://aka.doubaocdn.com/s/tMSLOBcLPk",
+  "url": "https://aka.doubaocdn.com/s/nNt4vWqtdm",
   "size": 91090323,
-  "sha256": "e1b45b75c6c935cd3e7f6a05a28ba5d1e50f9dd801f11ed99911daa489f60998",
-  "notes": "修复移动数据下检查更新问题：更新源改为并行请求、去掉失效镜像、延长超时；检查失败时显示当前网络（WiFi/移动数据/未联网）和具体错误，并可直接打开开锅的联网权限设置。软件本身不限制必须连 WiFi，移动数据也可检查和下载更新。"
+  "sha256": "9c92a2e0f7fd549333d611c641baccf97a76d160e222ace95c69645bbd9cc58e",
+  "notes": "修复移动数据下检查更新问题：6个更新源并行请求，自动取版本号最高的结果，去掉失效镜像并延长超时；检查失败时显示当前网络（WiFi/移动数据/未联网）和具体错误，并可直接打开开锅的联网权限设置。软件本身不限制必须连 WiFi，移动数据也可检查和下载更新。"
 }
