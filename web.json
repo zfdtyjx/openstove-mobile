@@ -1,7 +1,7 @@
 {
-  "webVersion": "1.7.21",
-  "minAppVersion": "1.7.21",
-  "baselineVersion": "1.7.21",
+  "webVersion": "1.7.22",
+  "minAppVersion": "1.7.22",
+  "baselineVersion": "1.7.22",
   "notes": "本版本请直接更新到最新完整安装包，跳过中间版本",
   "totalSize": 0,
   "files": [],
