@@ -1,9 +1,9 @@
 {
-  "version": "1.7.23",
-  "versionCode": 40,
-  "versionName": "1.7.23",
-  "url": "https://aka.doubaocdn.com/s/dkCObTZV0s",
+  "version": "1.7.24",
+  "versionCode": 41,
+  "versionName": "1.7.24",
+  "url": "https://aka.doubaocdn.com/s/OGROpkXnEa",
   "size": 91118995,
-  "sha256": "8cc8cb3f43746b2a9068224ef0ff93348d4d7bec13ee04c7307919874ea28cac",
-  "notes": "首页和厨房推荐改为优先按厨房现有食材筛选：只推荐用得上库存的菜，卡片直接标出已有/还缺食材，支持缺料一键加入采买清单；过期食材不参与推荐；修复鸡蛋误匹配鸡肉和食材用量说明混入配料的问题。"
+  "sha256": "b4768e70e391a86128a03f66d7b5967018b3723a9380895949acfb9f510acb0b",
+  "notes": "新增按用餐人数安排菜量：首页和厨房可选 1-8 人，推荐菜数随人数变化，食材用量、扣库存、缺料采买数量都按人数换算；推荐同时结合当前天气和厨房库存，库存优先并按天气匹配。"
 }
