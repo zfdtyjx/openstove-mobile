@@ -1,1 +1,42 @@
-{"webVersion":"1.7.27","minAppVersion":"1.7.26","baselineVersion":"1.7.26","notes":"轻量更新通道恢复版：修复定位天气地名显示繁体中文（改用 zh-Hans 并刷新旧缓存）；检查更新已具备防连点互斥。","totalSize":7122718,"files":[{"path":"app.js","size":111650,"sha256":"ec99586efaf732c2bf63aca7d09a90e2c1638195926dd05da78765c425968c27","url":"https://aka.doubaocdn.com/s/tvMH44VLAV"},{"path":"data.js","size":6986210,"sha256":"96c3b04e6c456aacb83ebf506b4e3fcc34a619b4ebb746c2a67b181dd63a858a","url":"https://aka.doubaocdn.com/s/gOfvTMXyvY"},{"path":"index.html","size":24858,"sha256":"f2acd3cb3b83547b32576125104a335141c5be21b1308c0ea36b7e2d01eb6899","url":"https://aka.doubaocdn.com/s/F1YxIAoMkx"}],"delete":[],"bundles":[{"path":"web-bundle-1.7.27.zip","size":2000209,"sha256":"8badac6a56793dafaac54c281cc5657aea54bfbd8a3bf998ad2a73bdd1b83a07","url":"https://aka.doubaocdn.com/s/DVdpwhD8EY","all":true,"files":["app.js","data.js","index.html"]}]}
+{
+ "webVersion": "1.7.29",
+ "minAppVersion": "1.7.28",
+ "baselineVersion": "1.7.28",
+ "notes": "轻量更新测试版：修复关于页内容版本显示；新增 10 道抖音菜谱后的首次完整轻量更新验证。",
+ "totalSize": 7150972,
+ "files": [
+  {
+   "path": "app.js",
+   "size": 111724,
+   "sha256": "11d8dae30cf03339b1b3f34730f74db81fb33dc8005495a4dec9f434e0ecd31a",
+   "url": "https://aka.doubaocdn.com/s/UTcdjczkCf"
+  },
+  {
+   "path": "data.js",
+   "size": 7014390,
+   "sha256": "60a64d46eb3284e3c07426e049081c0526d9924936b2d9e936e5a51e9e2e4e68",
+   "url": "https://aka.doubaocdn.com/s/WozjAqa1zG"
+  },
+  {
+   "path": "index.html",
+   "size": 24858,
+   "sha256": "8542196a3013b7da42715a3cc9121a6638a5a110cd4ad18d7b39aad4ffa112f9",
+   "url": "https://aka.doubaocdn.com/s/ai6GgKAV2j"
+  }
+ ],
+ "delete": [],
+ "bundles": [
+  {
+   "path": "web-bundle-1.7.29.zip",
+   "size": 2007195,
+   "sha256": "3b27766f8b2f8f3e570a0c17a22cffe9aed033144c1baf88c56f791a0c600f7f",
+   "url": "https://aka.doubaocdn.com/s/8Mx9c1ebAZ",
+   "all": true,
+   "files": [
+    "app.js",
+    "data.js",
+    "index.html"
+   ]
+  }
+ ]
+}
