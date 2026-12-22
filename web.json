@@ -1,15 +1,17 @@
 {
-  "webVersion": "1.7.23",
-  "minAppVersion": "1.7.22",
-  "baselineVersion": "1.7.22",
-  "notes": "首页和厨房推荐优先按厨房库存筛选，只推荐用得上现有食材的菜；卡片直接显示已有和还缺食材，支持缺料一键进采买；过期食材不参与推荐。",
-  "totalSize": 7144242,
-  "files": [
-    {"path": "app.css", "size": 24778, "sha256": "5c768f8097fff60448b686208db1b8b45f513abc998743c47b158b05be07cabc", "url": "https://aka.doubaocdn.com/s/DG1w4ffjUg"},
-    {"path": "app.js", "size": 108511, "sha256": "967994b2057722f90dd1dee7435617c6e51868eb63b833e2d9d0f8c1c959d690", "url": "https://aka.doubaocdn.com/s/uLkOMGShGJ"},
-    {"path": "data.js", "size": 6986210, "sha256": "6414036a1b72a0820e48b0fc40423650dda496311f32ea07034a9be00a468751", "url": "https://aka.doubaocdn.com/s/jhbMjwWKxB"},
-    {"path": "index.html", "size": 24743, "sha256": "f28518b4d27cd560601220fe5c76be8d784ab0d60333a4434d8200329d784151", "url": "https://aka.doubaocdn.com/s/RxsSmFMUMP"}
-  ],
-  "delete": [],
-  "bundles": [{"path": "web-bundle-1.7.23.zip", "size": 2014683, "sha256": "a80b8303c27d56564eb9b696711954db7bb32af210146f034aa56e54da60a3df", "url": "https://aka.doubaocdn.com/s/BBgZF3BJFU", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}]
+ "webVersion": "1.7.24",
+ "minAppVersion": "1.7.23",
+ "baselineVersion": "1.7.23",
+ "notes": "新增按用餐人数安排菜量：首页和厨房可选 1-8 人，推荐菜数随人数变化，食材用量、扣库存、缺料采买数量都按人数换算；推荐同时结合当前天气和厨房库存，库存优先并按天气匹配。",
+ "totalSize": 7147919,
+ "files": [
+  {"path": "app.css", "size": 25419, "sha256": "75e5cbc471a744c019b1dc0d9e0f2dbd154411166a399e65b293211f2561b6eb", "url": "https://aka.doubaocdn.com/s/SUWg2VVvkt"},
+  {"path": "app.js", "size": 111432, "sha256": "485f968e1de913537448ff8d9afb23ce5a291e9a7e666a17fbf24928ab932cdd", "url": "https://aka.doubaocdn.com/s/KDOQ5ecamI"},
+  {"path": "data.js", "size": 6986210, "sha256": "7bb145eed7e2023ab76cd48b5bada4803ca4f47ad7934ab963212a745f6ce005", "url": "https://aka.doubaocdn.com/s/gKs75O4U7m"},
+  {"path": "index.html", "size": 24858, "sha256": "a89e246c46ac722e8cb9d4a09a1327ecd0e191780aa722e172bedf93e785aab2", "url": "https://aka.doubaocdn.com/s/GTEyhVApgx"}
+ ],
+ "delete": [],
+ "bundles": [
+  {"path": "web-bundle-1.7.24.zip", "size": 2006449, "sha256": "a5c00bace5e55dc3b84463a9dfe918851cebbc33d957f2baa72954e9db9deb90", "url": "https://aka.doubaocdn.com/s/HWK9jvsOgj", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}
+ ]
 }
