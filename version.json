@@ -1,9 +1,9 @@
 {
-  "version": "1.7.22",
-  "versionCode": 39,
-  "versionName": "1.7.22",
-  "url": "https://aka.doubaocdn.com/s/3aGfBTH15S",
-  "size": 91114899,
-  "sha256": "2a2cc46fae509c5a8cb66991a0d82fd77a14abceb9fc7811e7be97a90d141d5c",
-  "notes": "天气从主界面大卡片缩成顶栏图标，放在收藏旁边，点图标查看当前天气详情；定位改为直接请求系统位置权限，不再提供手动选城市，权限被拒时可一键去设置开启；首次启动无天气缓存时自动请求定位。"
+  "version": "1.7.23",
+  "versionCode": 40,
+  "versionName": "1.7.23",
+  "url": "https://aka.doubaocdn.com/s/dkCObTZV0s",
+  "size": 91118995,
+  "sha256": "8cc8cb3f43746b2a9068224ef0ff93348d4d7bec13ee04c7307919874ea28cac",
+  "notes": "首页和厨房推荐改为优先按厨房现有食材筛选：只推荐用得上库存的菜，卡片直接标出已有/还缺食材，支持缺料一键加入采买清单；过期食材不参与推荐；修复鸡蛋误匹配鸡肉和食材用量说明混入配料的问题。"
 }
