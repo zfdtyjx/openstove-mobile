@@ -1,9 +1,9 @@
 {
-  "version": "1.7.26",
-  "versionCode": 43,
-  "versionName": "1.7.26",
-  "url": "https://aka.doubaocdn.com/s/tU6vtcAfQO",
-  "size": 91118995,
-  "sha256": "9532f8062e54fbb71d78b92a78196faa1c0e1fe8248b87846bda25b2f467ea7a",
-  "notes": "修复定位和天气地名显示繁体中文的问题：反向地理编码明确请求简体中文 zh-Hans，旧缓存自动丢弃并重新定位；同时包含检查更新防重复点击修复。"
+  "version": "1.7.28",
+  "versionCode": 44,
+  "versionName": "1.7.28",
+  "url": "https://aka.doubaocdn.com/s/cfQVpN5dN7",
+  "size": 91201775,
+  "sha256": "d1169de2b53fc0302a4e99fefc3fe838614df3a38e344c83c35eaa530b47c688",
+  "notes": "新增 10 道抖音热门菜谱（王刚、老饭骨、小高姐）；含定位天气地名简体中文修复与检查更新防连点修复。"
 }
