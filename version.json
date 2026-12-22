@@ -1,9 +1,9 @@
 {
-  "version": "1.7.24",
-  "versionCode": 41,
-  "versionName": "1.7.24",
-  "url": "https://aka.doubaocdn.com/s/OGROpkXnEa",
+  "version": "1.7.25",
+  "versionCode": 42,
+  "versionName": "1.7.25",
+  "url": "https://aka.doubaocdn.com/s/9gSv7tuUXu",
   "size": 91118995,
-  "sha256": "b4768e70e391a86128a03f66d7b5967018b3723a9380895949acfb9f510acb0b",
-  "notes": "新增按用餐人数安排菜量：首页和厨房可选 1-8 人，推荐菜数随人数变化，食材用量、扣库存、缺料采买数量都按人数换算；推荐同时结合当前天气和厨房库存，库存优先并按天气匹配。"
+  "sha256": "f82fc9528732d31a1e841fac7ea989404e57d67a6be0c643752386eb87fc2d42",
+  "notes": "修复重复点击“检查更新”会并发多个检查、弹窗和下载任务的问题：加入全局更新互斥守卫，同一时间只允许一个检查任务、一个下载任务、一个更新任务和一个更新弹窗；重复点击会提示正在处理中。"
 }
