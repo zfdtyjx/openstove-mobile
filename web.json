@@ -1,15 +1,15 @@
 {
-  "webVersion": "1.7.22",
-  "minAppVersion": "1.7.21",
-  "baselineVersion": "1.7.21",
-  "notes": "天气改为顶栏图标并放在收藏旁边，点击可看当前天气；定位改为直接请求系统位置权限，不再手动选城市",
-  "totalSize": 7138508,
+  "webVersion": "1.7.23",
+  "minAppVersion": "1.7.22",
+  "baselineVersion": "1.7.22",
+  "notes": "首页和厨房推荐优先按厨房库存筛选，只推荐用得上现有食材的菜；卡片直接显示已有和还缺食材，支持缺料一键进采买；过期食材不参与推荐。",
+  "totalSize": 7144242,
   "files": [
-    {"path": "app.css", "size": 24452, "sha256": "da23b96f88c777fcc521ab83fed08373cd268127b2b722f595a228bcf5cf34a6", "url": "https://aka.doubaocdn.com/s/i6G5ubyYLU"},
-    {"path": "app.js", "size": 103103, "sha256": "dc08787cf8a68a7945bf076a8eec32aca9c4db8305a9db37e3925e2171f7d97c", "url": "https://aka.doubaocdn.com/s/cEl7YziZFc"},
-    {"path": "data.js", "size": 6986210, "sha256": "1c39aef55cbb8144ae12c38eda03ecbc93d2006a27f098a8db2c44c84084a66b", "url": "https://aka.doubaocdn.com/s/iryJypZLN2"},
-    {"path": "index.html", "size": 24743, "sha256": "4b33b7463d549aeec3184eef5283ade0c23bca804dd13a2e9888ef2b11692b73", "url": "https://aka.doubaocdn.com/s/AUjmvkLS0j"}
+    {"path": "app.css", "size": 24778, "sha256": "5c768f8097fff60448b686208db1b8b45f513abc998743c47b158b05be07cabc", "url": "https://aka.doubaocdn.com/s/DG1w4ffjUg"},
+    {"path": "app.js", "size": 108511, "sha256": "967994b2057722f90dd1dee7435617c6e51868eb63b833e2d9d0f8c1c959d690", "url": "https://aka.doubaocdn.com/s/uLkOMGShGJ"},
+    {"path": "data.js", "size": 6986210, "sha256": "6414036a1b72a0820e48b0fc40423650dda496311f32ea07034a9be00a468751", "url": "https://aka.doubaocdn.com/s/jhbMjwWKxB"},
+    {"path": "index.html", "size": 24743, "sha256": "f28518b4d27cd560601220fe5c76be8d784ab0d60333a4434d8200329d784151", "url": "https://aka.doubaocdn.com/s/RxsSmFMUMP"}
   ],
   "delete": [],
-  "bundles": [{"path": "web-bundle-1.7.22.zip", "size": 2004349, "sha256": "210a13d120ffce6928c12c83c271fabdd9e4331b2f4bdcd192d8e991c295cdd8", "url": "https://aka.doubaocdn.com/s/l6tobVvMcN", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}]
+  "bundles": [{"path": "web-bundle-1.7.23.zip", "size": 2014683, "sha256": "a80b8303c27d56564eb9b696711954db7bb32af210146f034aa56e54da60a3df", "url": "https://aka.doubaocdn.com/s/BBgZF3BJFU", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}]
 }
