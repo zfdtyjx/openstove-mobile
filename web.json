@@ -1,17 +1,1 @@
-{
- "webVersion": "1.7.24",
- "minAppVersion": "1.7.23",
- "baselineVersion": "1.7.23",
- "notes": "新增按用餐人数安排菜量：首页和厨房可选 1-8 人，推荐菜数随人数变化，食材用量、扣库存、缺料采买数量都按人数换算；推荐同时结合当前天气和厨房库存，库存优先并按天气匹配。",
- "totalSize": 7147919,
- "files": [
-  {"path": "app.css", "size": 25419, "sha256": "75e5cbc471a744c019b1dc0d9e0f2dbd154411166a399e65b293211f2561b6eb", "url": "https://aka.doubaocdn.com/s/SUWg2VVvkt"},
-  {"path": "app.js", "size": 111432, "sha256": "485f968e1de913537448ff8d9afb23ce5a291e9a7e666a17fbf24928ab932cdd", "url": "https://aka.doubaocdn.com/s/KDOQ5ecamI"},
-  {"path": "data.js", "size": 6986210, "sha256": "7bb145eed7e2023ab76cd48b5bada4803ca4f47ad7934ab963212a745f6ce005", "url": "https://aka.doubaocdn.com/s/gKs75O4U7m"},
-  {"path": "index.html", "size": 24858, "sha256": "a89e246c46ac722e8cb9d4a09a1327ecd0e191780aa722e172bedf93e785aab2", "url": "https://aka.doubaocdn.com/s/GTEyhVApgx"}
- ],
- "delete": [],
- "bundles": [
-  {"path": "web-bundle-1.7.24.zip", "size": 2006449, "sha256": "a5c00bace5e55dc3b84463a9dfe918851cebbc33d957f2baa72954e9db9deb90", "url": "https://aka.doubaocdn.com/s/HWK9jvsOgj", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}
- ]
-}
+{"webVersion":"1.7.26","minAppVersion":"1.7.25","baselineVersion":"1.7.25","notes":"修复定位和天气地名显示繁体中文的问题：反向地理编码明确请求简体中文 zh-Hans，旧缓存自动丢弃并重新定位；同时包含检查更新防重复点击修复。","totalSize":7122718,"files":[{"path":"app.js","size":111650,"sha256":"510fd4a02f9daf1fcf773c8859f0ce7c796e4a56419491eaa63a3613be7aa766","url":"https://aka.doubaocdn.com/s/wxDpkzRxGT"},{"path":"data.js","size":6986210,"sha256":"e79ea36e7453ef58e27da8457c4cd5b203d2e5b9f52456485f5a63780d09347c","url":"https://aka.doubaocdn.com/s/mdejpgNVxK"},{"path":"index.html","size":24858,"sha256":"ee0196e3e468edd436281a4af94f39b0b14b1b90f3d3e6a724667a7415632e10","url":"https://aka.doubaocdn.com/s/Ig8CqJTdF9"}],"delete":[],"bundles":[{"path":"web-bundle-1.7.26.zip","size":2000209,"sha256":"33b8ca554a82054e20889bdefcb5a3dd40a2cfc2c53e60da5868b8ff2e1bdd97","url":"https://aka.doubaocdn.com/s/yGsEXV7C8U","all":true,"files":["app.js","data.js","index.html"]}]}
