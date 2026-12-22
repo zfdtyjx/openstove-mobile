@@ -1,9 +1,9 @@
 {
-  "version": "1.7.28",
-  "versionCode": 44,
-  "versionName": "1.7.28",
-  "url": "https://aka.doubaocdn.com/s/cfQVpN5dN7",
+  "version": "1.7.29",
+  "versionCode": 45,
+  "versionName": "1.7.29",
+  "url": "https://aka.doubaocdn.com/s/Qrm6O9jfcw",
   "size": 91201775,
-  "sha256": "d1169de2b53fc0302a4e99fefc3fe838614df3a38e344c83c35eaa530b47c688",
-  "notes": "新增 10 道抖音热门菜谱（王刚、老饭骨、小高姐）；含定位天气地名简体中文修复与检查更新防连点修复。"
+  "sha256": "bfe2aff0bd5a0d31f6dd38ced544238e41099eec8928ccfe97f69c0b8300635e",
+  "notes": "轻量更新测试版：修复关于页内容版本显示；从 v1.7.28 起首次可按轻量通道更新（约 1.91 MB 压缩包，不用重装 91 MB）。"
 }
