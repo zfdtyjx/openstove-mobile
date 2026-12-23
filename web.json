@@ -8,8 +8,14 @@
   "1.7.32"
  ],
  "notes": "轻量更新恢复：累计兼容 1.7.30-1.7.32，只发真正改动的网页文件（几十KB）；补上统一进度面板与覆盖层启动握手/回滚",
- "totalSize": 153972,
+ "totalSize": 185413,
  "files": [
+  {
+   "path": "app.css",
+   "size": 31441,
+   "sha256": "0191c53c53fdb0becfd26a98e006a4a13f1bbf682120d423a9db77af72a0dd23",
+   "url": "https://aka.doubaocdn.com/s/24accIFxJq"
+  },
   {
    "path": "app.js",
    "size": 128194,
@@ -27,11 +33,12 @@
  "bundles": [
   {
    "path": "web-bundle-1.7.33.zip",
-   "size": 43681,
-   "sha256": "120383814489949522bc56ec98d68c96d5adf2b744d6ff0bfc0dc9e1f6aceea6",
-   "url": "https://aka.doubaocdn.com/s/vYNuzyeNKW",
+   "size": 50854,
+   "sha256": "b56e281c792be48c9ee433e3acaa2b029f17b5466323d8c463db224ee0510b3c",
+   "url": "https://aka.doubaocdn.com/s/Sk3iPuVQ7y",
    "all": true,
    "files": [
+    "app.css",
     "app.js",
     "index.html"
    ]
