@@ -1,9 +1,9 @@
 {
-  "version": "1.7.29",
-  "versionCode": 45,
-  "versionName": "1.7.29",
-  "url": "https://aka.doubaocdn.com/s/Qrm6O9jfcw",
-  "size": 91201775,
-  "sha256": "bfe2aff0bd5a0d31f6dd38ced544238e41099eec8928ccfe97f69c0b8300635e",
-  "notes": "轻量更新测试版：修复关于页内容版本显示；从 v1.7.28 起首次可按轻量通道更新（约 1.91 MB 压缩包，不用重装 91 MB）。"
+  "version": "1.7.30",
+  "versionCode": 46,
+  "versionName": "1.7.30",
+  "url": "https://aka.doubaocdn.com/s/wbFFivQ1rG",
+  "size": 91409585,
+  "sha256": "603a6d2eb678901179257830552ec49572f558bcf2591d8c17a2f17acb8f6ef2",
+  "notes": "新增 10 道抖音热门菜谱并同步今日采集 25 道；v1.7.30 完整包，1.7.29 可直接走轻量更新。"
 }
