@@ -1,17 +1,49 @@
 {
- "webVersion": "1.7.31",
+ "webVersion": "1.7.32",
  "minAppVersion": "1.7.28",
- "baselineVersion": "1.7.30",
- "notes": "菜谱页只保留完整菜谱；用餐人数、忌口设置、库存、推荐和采买集中到厨房；整体界面重做，功能全量检查",
- "totalSize": 7277535,
+ "baselineVersion": "1.7.31",
+ "notes": "今日推荐：按库存/人数/场景/家庭每位成员口味综合推荐，合并生成采买清单；主页不再按个人忌口辣度过滤",
+ "totalSize": 7293620,
  "files": [
-  {"path": "app.css", "size": 29952, "sha256": "b6ad0a66fe3876db141ba7d60623683178a5cb4b985aa4ae23c9496b7064197b", "url": "https://aka.doubaocdn.com/s/7byoshfsRt"},
-  {"path": "app.js", "size": 113560, "sha256": "b4202ccd3fb2d0ab1784e02ecf26f562557b5b7c6b5bcf1792326a2ff15c425d", "url": "https://aka.doubaocdn.com/s/zV7QP366je"},
-  {"path": "data.js", "size": 7108385, "sha256": "5419c84324ecef7fe815767c9e57693006b084dac8b2f84a05775a47422ae344", "url": "https://aka.doubaocdn.com/s/QOGtwcjVqJ"},
-  {"path": "index.html", "size": 25638, "sha256": "aac6ab79a30c7b8869031f57d081337e8e13d78d18cfcaa6f867081c42738b80", "url": "https://aka.doubaocdn.com/s/v40WTAXy5Y"}
+  {
+   "path": "app.css",
+   "size": 31441,
+   "sha256": "0191c53c53fdb0becfd26a98e006a4a13f1bbf682120d423a9db77af72a0dd23",
+   "url": "https://aka.doubaocdn.com/s/JZnCg7tkvK"
+  },
+  {
+   "path": "app.js",
+   "size": 128016,
+   "sha256": "cbda1036f81f7f8292b9596e96536f52c46d9103a7d695f39128b884eca0a805",
+   "url": "https://aka.doubaocdn.com/s/qDqeDvDdzU"
+  },
+  {
+   "path": "data.js",
+   "size": 7108385,
+   "sha256": "277780f865a16d1689e1ea56f6b7a4c484014d90de891afaa6606a96121fd42e",
+   "url": "https://aka.doubaocdn.com/s/4n8NPUr6vG"
+  },
+  {
+   "path": "index.html",
+   "size": 25778,
+   "sha256": "36974abd87ed97f201df7f6e644b81fc9f3ccd574d4604427707d47dcb11cfae",
+   "url": "https://aka.doubaocdn.com/s/EqnKkFZQkI"
+  }
  ],
  "delete": [],
  "bundles": [
-  {"path": "web-bundle-1.7.31.zip", "size": 2039433, "sha256": "b495efac48897f435b4e253f4a55f87b85ab263a0d9f868b3010d1bb9f1119e3", "url": "https://aka.doubaocdn.com/s/mi4l4UW9o2", "all": true, "files": ["app.css", "app.js", "data.js", "index.html"]}
+  {
+   "path": "web-bundle-1.7.32.zip",
+   "size": 2044003,
+   "sha256": "1e15193fcdfb1c9827ad6988c58bc1b66955c06ea827d56cb672f132dd905c0c",
+   "url": "https://aka.doubaocdn.com/s/8BzKypzphO",
+   "all": true,
+   "files": [
+    "app.css",
+    "app.js",
+    "data.js",
+    "index.html"
+   ]
+  }
  ]
 }
