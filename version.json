@@ -1,9 +1,9 @@
 {
-  "version": "1.7.31",
-  "versionCode": 47,
-  "versionName": "1.7.31",
-  "url": "https://aka.doubaocdn.com/s/fZf5JqUmRJ",
-  "size": 91409585,
-  "sha256": "d57965fbd6315d94cc2cbbcc8443ca2165493d41770f8312ec08590781b6a074",
-  "notes": "菜谱页只保留完整菜谱；用餐人数、忌口设置、库存、推荐和采买都集中到厨房；整体界面重做，功能全量检查。"
+  "version": "1.7.32",
+  "versionCode": 48,
+  "versionName": "1.7.32",
+  "url": "https://aka.doubaocdn.com/s/zMDXeUdhb3",
+  "size": 91413681,
+  "sha256": "87319cc47f05bc68d09f85e01913b4e2f3633f60e33ecdb745944bb19427ddc8",
+  "notes": "厨房改为今日推荐：结合库存、人数、场景和家庭每位成员的口味综合推荐，合并生成采买清单；主页菜谱不再按个人忌口和辣度过滤。"
 }
