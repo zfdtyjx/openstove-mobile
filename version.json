@@ -1,9 +1,9 @@
 {
-  "version": "1.7.32",
-  "versionCode": 48,
-  "versionName": "1.7.32",
-  "url": "https://aka.doubaocdn.com/s/zMDXeUdhb3",
-  "size": 91413681,
-  "sha256": "87319cc47f05bc68d09f85e01913b4e2f3633f60e33ecdb745944bb19427ddc8",
-  "notes": "厨房改为今日推荐：结合库存、人数、场景和家庭每位成员的口味综合推荐，合并生成采买清单；主页菜谱不再按个人忌口和辣度过滤。"
+  "version": "1.7.33",
+  "versionCode": 49,
+  "versionName": "1.7.33",
+  "url": "https://aka.doubaocdn.com/s/wrsAgVTHT3",
+  "size": 91417777,
+  "sha256": "f396402e976f66d576554a43232a4ee8365cee219b3db8f5a829051e0ef34846",
+  "notes": "补齐统一更新框架：进度面板（大百分比/速度/阶段/完成后停留800ms）、覆盖层appReady握手和10秒超时回滚；轻量更新支持1.7.30-1.7.32一步到1.7.33，且不再下发未变的7MB菜谱数据。"
 }
