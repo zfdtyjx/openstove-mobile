@@ -1,47 +1,38 @@
 {
- "webVersion": "1.7.32",
- "minAppVersion": "1.7.28",
- "baselineVersion": "1.7.31",
- "notes": "今日推荐：按库存/人数/场景/家庭每位成员口味综合推荐，合并生成采买清单；主页不再按个人忌口辣度过滤",
- "totalSize": 7293620,
+ "webVersion": "1.7.33",
+ "minAppVersion": "1.7.30",
+ "baselineVersion": "1.7.32",
+ "compatibleBaselines": [
+  "1.7.30",
+  "1.7.31",
+  "1.7.32"
+ ],
+ "notes": "轻量更新恢复：累计兼容 1.7.30-1.7.32，只发真正改动的网页文件（几十KB）；补上统一进度面板与覆盖层启动握手/回滚",
+ "totalSize": 153972,
  "files": [
   {
-   "path": "app.css",
-   "size": 31441,
-   "sha256": "0191c53c53fdb0becfd26a98e006a4a13f1bbf682120d423a9db77af72a0dd23",
-   "url": "https://aka.doubaocdn.com/s/JZnCg7tkvK"
-  },
-  {
    "path": "app.js",
-   "size": 128016,
-   "sha256": "cbda1036f81f7f8292b9596e96536f52c46d9103a7d695f39128b884eca0a805",
-   "url": "https://aka.doubaocdn.com/s/qDqeDvDdzU"
-  },
-  {
-   "path": "data.js",
-   "size": 7108385,
-   "sha256": "277780f865a16d1689e1ea56f6b7a4c484014d90de891afaa6606a96121fd42e",
-   "url": "https://aka.doubaocdn.com/s/4n8NPUr6vG"
+   "size": 128194,
+   "sha256": "4c56b4d290af3c14b45f22b8f5d654ac82e17e4d094ec921dee9d2e427ec241e",
+   "url": "https://aka.doubaocdn.com/s/vLSAlISpnI"
   },
   {
    "path": "index.html",
    "size": 25778,
-   "sha256": "36974abd87ed97f201df7f6e644b81fc9f3ccd574d4604427707d47dcb11cfae",
-   "url": "https://aka.doubaocdn.com/s/EqnKkFZQkI"
+   "sha256": "9bf20a68c898f8c70272742f1f754c58c9660c89a994788667c5676401e9170b",
+   "url": "https://aka.doubaocdn.com/s/51Va3uEcA4"
   }
  ],
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.7.32.zip",
-   "size": 2044003,
-   "sha256": "1e15193fcdfb1c9827ad6988c58bc1b66955c06ea827d56cb672f132dd905c0c",
-   "url": "https://aka.doubaocdn.com/s/8BzKypzphO",
+   "path": "web-bundle-1.7.33.zip",
+   "size": 43681,
+   "sha256": "120383814489949522bc56ec98d68c96d5adf2b744d6ff0bfc0dc9e1f6aceea6",
+   "url": "https://aka.doubaocdn.com/s/vYNuzyeNKW",
    "all": true,
    "files": [
-    "app.css",
     "app.js",
-    "data.js",
     "index.html"
    ]
   }
