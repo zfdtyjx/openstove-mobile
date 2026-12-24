@@ -1,9 +1,9 @@
 {
-  "version": "1.7.36",
-  "versionCode": 52,
-  "versionName": "1.7.36",
-  "url": "https://aka.doubaocdn.com/s/Hie3BlfJTg",
+  "version": "1.7.37",
+  "versionCode": 53,
+  "versionName": "1.7.37",
+  "url": "https://aka.doubaocdn.com/s/zvTtqRq6GD",
   "size": 91695391,
-  "sha256": "c62820d9414f7ec56b2d921d34f837c9c331521d672e660fbd3ef6ec203e29a5",
-  "notes": "今日推荐每道菜谱后新增「换一个」刷新按钮，可单道或连续换掉不想吃的菜，另提供「全部换一批」和「恢复默认」；换菜记录单独保存并按天重置，不动旧版存储；采买清单和做饭顺序按新菜联动，全量测试 215/215 通过。"
+  "sha256": "098f482184a61c52e9532a869104ca71aab71ffeb8698271ad41dcb007c07f22",
+  "notes": "修复今日推荐卡片文字重叠：标签行改为多行正常换行，不再锁死 19px 高度压住「还没加库存」等库存文字；保留每道菜「换一个」刷新按钮、全部换一批和恢复默认，旧版存储继续兼容，全量测试 216/216 通过。"
 }
