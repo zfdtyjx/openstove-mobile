@@ -1,9 +1,9 @@
 {
-  "version": "1.7.33",
-  "versionCode": 49,
-  "versionName": "1.7.33",
-  "url": "https://aka.doubaocdn.com/s/wrsAgVTHT3",
-  "size": 91417777,
-  "sha256": "f396402e976f66d576554a43232a4ee8365cee219b3db8f5a829051e0ef34846",
-  "notes": "补齐统一更新框架：进度面板（大百分比/速度/阶段/完成后停留800ms）、覆盖层appReady握手和10秒超时回滚；轻量更新支持1.7.30-1.7.32一步到1.7.33，且不再下发未变的7MB菜谱数据。"
+  "version": "1.7.34",
+  "versionCode": 50,
+  "versionName": "1.7.34",
+  "url": "https://aka.doubaocdn.com/s/q1fWP4NIzh",
+  "size": 91683103,
+  "sha256": "872ce02baf938d9fbbe9020ac6fc46e73d8a5aec70ea0bdb297efde539406f54",
+  "notes": "新增 10 道抖音热门菜谱和 27 道全网采集菜谱，全库 1741 道完整菜谱；补齐新采菜谱本地占位图，全量测试 183/183 通过。"
 }
