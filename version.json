@@ -1,9 +1,9 @@
 {
-  "version": "1.7.40",
-  "versionCode": 56,
-  "versionName": "1.7.40",
-  "url": "https://aka.doubaocdn.com/s/vD2WCd2Dgc",
+  "version": "1.7.41",
+  "versionCode": 57,
+  "versionName": "1.7.41",
+  "url": "https://aka.doubaocdn.com/s/oMizXf54xJ",
   "size": 91947827,
-  "sha256": "28f10a608fae0a2b1a0f602eaf87882cca678a624de10b9a8bbfc0de7a55fa0c",
-  "notes": "今日推荐优化：整餐汤水/炖煲（含汤羹、煲、炖菜、上汤菜、汤面）最多 1 道，避免一桌推荐出三个汤；修正炖粉条、粉丝煲等被误当主食；保留主食、荤素搭配、水产最多 1 道和单道换菜/全部换一批；全量测试 224/224 通过。"
+  "sha256": "d044930225aa1c81880dd6df4c7d6bd24a27a2f734c98ad791c85d298c1d1946",
+  "notes": "菜谱静默自动更新：只改 data.js/img 菜谱内容的轻量包，联网后自动检查并在后台静默下载、校验、落盘，WiFi/有线直接下，移动数据下包体≤10MB 也自动下；功能/APK 更新仍保留弹窗确认；修复今日推荐汤水上限、保留主食与荤素搭配；全量测试 224/224、更新策略与互斥 Java 测试全通过。"
 }
