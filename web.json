@@ -1,264 +1,119 @@
 {
- "webVersion": "1.7.41.1",
+ "webVersion": "1.7.41.2",
  "minAppVersion": "1.7.41",
  "baselineVersion": "1.7.41",
- "compatibleBaselines": [],
- "notes": "新增 10 道抖音菜谱：珊瑚白菜、国宴罐焖牛肉、老饭骨辣子鸡、葱烧蹄筋、炸酥肉、四凉菜、凉拌脆黄瓜、水晶牛肉冻、十三香小龙虾、红糖花生汤圆",
- "totalSize": 7689723,
+ "compatibleBaselines": ["1.7.41.1"],
+ "notes": "抖音热门食谱每日更新 2026-12-27",
+ "totalSize": 8039741,
  "files": [
-  {
-   "path": "data.js",
-   "size": 7413295,
-   "sha256": "616d6aa2ac71d12188157363f065411f9fa2a27d85a85e1fd307c67696730bd7",
-   "url": "https://aka.doubaocdn.com/s/hCs9oa18iT"
-  },
-  {
-   "path": "img/src/06897e74d6a338ac.webp",
-   "size": 12740,
-   "sha256": "04fbdead191024e9ecb2dee7b105cbbf492e73f65dc94df58d096bfc913ca38b",
-   "url": "https://aka.doubaocdn.com/s/AlkyWqvU4L"
-  },
-  {
-   "path": "img/src/144848ff23ab2d99.webp",
-   "size": 4520,
-   "sha256": "6e6538f365eeb71bd4666eef1c1ca95870aa49d12fe40da56f04cbbcb4f5a525",
-   "url": "https://aka.doubaocdn.com/s/kzI69FiJiV"
-  },
-  {
-   "path": "img/src/1b94842be40aceb6.webp",
-   "size": 5620,
-   "sha256": "d0368a3888699b58377bbeefd104cc6d53ebbe7d9d1ae886474deed56cc65a7d",
-   "url": "https://aka.doubaocdn.com/s/T3Fqn3ENVw"
-  },
-  {
-   "path": "img/src/1ceddfca40381fdf.webp",
-   "size": 7352,
-   "sha256": "2a1ede4583277110c412f3b20bc716a4605006b939e4a3dcdcc6b77bf63f7a52",
-   "url": "https://aka.doubaocdn.com/s/rPg1YN6e1b"
-  },
-  {
-   "path": "img/src/280a79226d489410.webp",
-   "size": 10010,
-   "sha256": "91c54dae77550a4e96695394c0c43540d0966105b402ddf32c937258f492a427",
-   "url": "https://aka.doubaocdn.com/s/2UExV9IVcS"
-  },
-  {
-   "path": "img/src/2cc3c1f4eb43f092.webp",
-   "size": 7636,
-   "sha256": "ec977b4ac73a08d43e1da0250a4e20a0ddf48e3e51781d897cb7460a4781c352",
-   "url": "https://aka.doubaocdn.com/s/TFFQJGVdL9"
-  },
-  {
-   "path": "img/src/33a4b0b41b2e93c2.webp",
-   "size": 5882,
-   "sha256": "c5814a8ad63f3d735ff4bba10fe534dcf8e04379bd8d34547dafe33dbe62adb9",
-   "url": "https://aka.doubaocdn.com/s/WHWFlUG02D"
-  },
-  {
-   "path": "img/src/34ac0973d851b3fb.webp",
-   "size": 6332,
-   "sha256": "97bc42bc93a59de9838237d2a03d4ffac7be103256efc6047feaa1298ed55645",
-   "url": "https://aka.doubaocdn.com/s/WUeDDzJY9r"
-  },
-  {
-   "path": "img/src/47e9e1719ab44dc8.webp",
-   "size": 6388,
-   "sha256": "f5280d10853540b4a555800fc2e00ca0aedfd9e900601a0d5697568a7d61745f",
-   "url": "https://aka.doubaocdn.com/s/C4AUTvoJbI"
-  },
-  {
-   "path": "img/src/4a59e0bab0531619.webp",
-   "size": 4750,
-   "sha256": "a17b299377fb5acece07ec13ad48756a1296f80f89ffccaacfc364049e8d85d5",
-   "url": "https://aka.doubaocdn.com/s/uRJUBGnUjh"
-  },
-  {
-   "path": "img/src/4af75c55320740f2.webp",
-   "size": 7220,
-   "sha256": "7b7987ab5c8d3204fb95b6974cc585d5218e016f34f16230a7e70371f820293d",
-   "url": "https://aka.doubaocdn.com/s/IO458YMCOT"
-  },
-  {
-   "path": "img/src/4b29a7e3a575344d.webp",
-   "size": 6850,
-   "sha256": "d248368845d742940cd88047304b5677eb366a80ad22e230eb55507a4920d654",
-   "url": "https://aka.doubaocdn.com/s/m4Dv85RN8o"
-  },
-  {
-   "path": "img/src/4d6bb006c7796a60.webp",
-   "size": 6016,
-   "sha256": "9936bd205b8b1025c539ee0040fc37f5f54a133937b66e785a36562b4a461eef",
-   "url": "https://aka.doubaocdn.com/s/USG7dM2LgT"
-  },
-  {
-   "path": "img/src/4dab0f82abf6c66b.webp",
-   "size": 5710,
-   "sha256": "bb89e06ee58a5a41234a1a7520768f33dbce9b9fe792dd4769e052de44d5d7fb",
-   "url": "https://aka.doubaocdn.com/s/JaaDNTyjxZ"
-  },
-  {
-   "path": "img/src/556e5c24eeafd01d.webp",
-   "size": 9348,
-   "sha256": "a7579838745a7f277bb1bc7a9680225e5d1082aa7fb70263ffa7fc0a841cc8c2",
-   "url": "https://aka.doubaocdn.com/s/JMjafI3BY4"
-  },
-  {
-   "path": "img/src/7122fca26ed67458.webp",
-   "size": 6108,
-   "sha256": "eb0e01c0d901d245fffdc959ebecce25d9bc591b76276baec0bf0163608aac09",
-   "url": "https://aka.doubaocdn.com/s/SK3JCEvoUl"
-  },
-  {
-   "path": "img/src/79f76be276f78fcf.webp",
-   "size": 7082,
-   "sha256": "291cf9c9576d1be310121aa324492ae91eba2a4a8d1014d8a64911b4eca9dc65",
-   "url": "https://aka.doubaocdn.com/s/F5pczMOxzX"
-  },
-  {
-   "path": "img/src/895bcdd416508569.webp",
-   "size": 6600,
-   "sha256": "8012b4a71952d695f20a5ea918e8a2bfb83927fbbeb34232ae46e6e22715b180",
-   "url": "https://aka.doubaocdn.com/s/SNP0RtXfmh"
-  },
-  {
-   "path": "img/src/8d4aa28a737c833b.webp",
-   "size": 9234,
-   "sha256": "cd5372791221d4364881f574e92a7b23a4710dba2d996b676d9f4b9d7368bce5",
-   "url": "https://aka.doubaocdn.com/s/qNOVgOE8Mr"
-  },
-  {
-   "path": "img/src/98af2b3643d099a0.webp",
-   "size": 9678,
-   "sha256": "2427cedc196dd9dcd6c8d1ae04a264afbd3e3fd7f6782d18ca5deb5d655bf4a6",
-   "url": "https://aka.doubaocdn.com/s/W3MBYVVhlH"
-  },
-  {
-   "path": "img/src/9a741d03454f044b.webp",
-   "size": 14348,
-   "sha256": "07197dd4b195cf4c3d072c334b25e7e67d5ad211421fb0a509742c38d26f08fb",
-   "url": "https://aka.doubaocdn.com/s/fC5YBvleaK"
-  },
-  {
-   "path": "img/src/9b54e2ad6bb7fda3.webp",
-   "size": 6932,
-   "sha256": "bb3f1d0660c34381b47b739e7f84ebaec7d84a7f79176900a62d49da0b06912b",
-   "url": "https://aka.doubaocdn.com/s/FiS023sYF7"
-  },
-  {
-   "path": "img/src/9c0465c3f0a53a04.webp",
-   "size": 7764,
-   "sha256": "db03b3a7105fb30070b24a5211dc046ede1df06129d1ae92efc9ed3874d4bf49",
-   "url": "https://aka.doubaocdn.com/s/uDa3xwjVAQ"
-  },
-  {
-   "path": "img/src/a3fb31a359803fe4.webp",
-   "size": 6204,
-   "sha256": "4659719b4af518d320c5cf4455c5ea4fc863f698066d0da537d15030c97df124",
-   "url": "https://aka.doubaocdn.com/s/8L1EnrW05F"
-  },
-  {
-   "path": "img/src/a887924198dcff25.webp",
-   "size": 6824,
-   "sha256": "e3a849a806b7cacbd1c9f593bba173f8aecf5f7c87a582d9d4a73906e3a00bee",
-   "url": "https://aka.doubaocdn.com/s/UEvPyUywj4"
-  },
-  {
-   "path": "img/src/aa82ebead7432d21.webp",
-   "size": 7048,
-   "sha256": "05e8675d6ec867bfba2beeb43baad507489bad45e8c53d80617ee1e11210ae58",
-   "url": "https://aka.doubaocdn.com/s/VhUvIk1mMk"
-  },
-  {
-   "path": "img/src/adfe426879012c25.webp",
-   "size": 7210,
-   "sha256": "a2ffca9d7b490e56476b78b99d9603faf3a923a934cb5caa161cef02adf76a6b",
-   "url": "https://aka.doubaocdn.com/s/J300UEG7RZ"
-  },
-  {
-   "path": "img/src/af0a1fd51977974b.webp",
-   "size": 6852,
-   "sha256": "2f00907dcd30f31c9afde2a7057e9c507da8c9d8bce195b6820c6c6e2294c98b",
-   "url": "https://aka.doubaocdn.com/s/dCVC3wsgHP"
-  },
-  {
-   "path": "img/src/d030100a9c40825c.webp",
-   "size": 5292,
-   "sha256": "42ccbbc85ef4d7a95df0f8fae629f19b24d36f85099e2059511ee61d85813da2",
-   "url": "https://aka.doubaocdn.com/s/PzubxCnx0S"
-  },
-  {
-   "path": "img/src/d609e8f42f51f964.webp",
-   "size": 7430,
-   "sha256": "5562780be4f295f64fe312e356e63594248d9a666653792550e2762fa9a46b06",
-   "url": "https://aka.doubaocdn.com/s/CTFpm8ALUt"
-  },
-  {
-   "path": "img/src/d9cc91e87601f15f.webp",
-   "size": 10268,
-   "sha256": "dbebb66d318f118269e8506644fbadd915085d5ab339103807fecdd8c38c6269",
-   "url": "https://aka.doubaocdn.com/s/F3SaXCZyY2"
-  },
-  {
-   "path": "img/src/db49aa785f46470f.webp",
-   "size": 5014,
-   "sha256": "b27a476adcc09dfb4462d557b97d41905a6087d0976636b219d2412e8e1ffb7d",
-   "url": "https://aka.doubaocdn.com/s/RD9bfdfjUN"
-  },
-  {
-   "path": "img/src/dbdd7812aab611cc.webp",
-   "size": 6886,
-   "sha256": "010e826ce3b70db0c5d8a367a04d1c652bb1a97114639889ae0ba20a0792bcfc",
-   "url": "https://aka.doubaocdn.com/s/yLR1HPaT0B"
-  },
-  {
-   "path": "img/src/e433d0c60d4f1e5c.webp",
-   "size": 6804,
-   "sha256": "936c59eb9cffa9e38a639e63ea87082c505ff86627c7bb5411655ff817492229",
-   "url": "https://aka.doubaocdn.com/s/WO3iQwSewh"
-  },
-  {
-   "path": "img/src/e88bb9c335982779.webp",
-   "size": 5898,
-   "sha256": "c893ee27bf843a32b033b143f32011d938f344dcb07ad6570b05bfc7b9b08acf",
-   "url": "https://aka.doubaocdn.com/s/4XINbKTIvJ"
-  },
-  {
-   "path": "img/src/eb55d1e6470d24fd.webp",
-   "size": 5384,
-   "sha256": "2d1928803512e6fbf684026eaeaa0f13cc5ac50433c2493f2a2748d8e96d150e",
-   "url": "https://aka.doubaocdn.com/s/AWB5bXUQYc"
-  },
-  {
-   "path": "img/src/f18cc8e30cbce8d1.webp",
-   "size": 8806,
-   "sha256": "962fc1ab892c4b7ac41197fcd65b5947d2ca2af9fa202a60567ca49f95b6b1b3",
-   "url": "https://aka.doubaocdn.com/s/CQLp7l30nm"
-  },
-  {
-   "path": "img/src/fc0be6df26826e2f.webp",
-   "size": 6388,
-   "sha256": "171e9ebf71cce9bbfa0485abce7f58a21fe8fd219aa779c4227029d134279dcb",
-   "url": "https://aka.doubaocdn.com/s/YbmBYTX0zB"
-  }
+  {"path":"data.js","size":7516401,"sha256":"74745c8d63a521d5dd5733c284cf76011620d02e1b04b8d76b5d95c66ad151e5","url":"https://aka.doubaocdn.com/s/TkiT79pCbI"},
+  {"path":"img/src/0223a53d26ac206c.webp","size":5558,"sha256":"690c5968481bdbf12a6ba71937d2e7bd372ded1c98407979717f9ee93b0272af","url":"https://aka.doubaocdn.com/s/ILr2SHM25J"},
+  {"path":"img/src/06897e74d6a338ac.webp","size":12740,"sha256":"04fbdead191024e9ecb2dee7b105cbbf492e73f65dc94df58d096bfc913ca38b","url":"https://aka.doubaocdn.com/s/AlkyWqvU4L"},
+  {"path":"img/src/0a4047f6bdc13ca6.webp","size":7662,"sha256":"caee9dbc32bda822acbf8230063bb511a2f03de05b05f320f7ea6797a7ba8575","url":"https://aka.doubaocdn.com/s/3z8c4dG7yK"},
+  {"path":"img/src/0babd8894634e4c5.webp","size":6164,"sha256":"f4527fcf97581824e82d6a34877bd00ff8d812cfa6391b49a6495317ede3e6a7","url":"https://aka.doubaocdn.com/s/kJjyTMF7ji"},
+  {"path":"img/src/0f6bcb611fc2a8b7.webp","size":8420,"sha256":"21164e5f9aef4383718f3340571ccf3812440d35a1f4da9a27941f7e34307f2a","url":"https://aka.doubaocdn.com/s/XIOVPdRU6q"},
+  {"path":"img/src/144848ff23ab2d99.webp","size":4520,"sha256":"6e6538f365eeb71bd4666eef1c1ca95870aa49d12fe40da56f04cbbcb4f5a525","url":"https://aka.doubaocdn.com/s/kzI69FiJiV"},
+  {"path":"img/src/150f04e37bcf61e8.webp","size":4962,"sha256":"4847a12d7e20a68e1c869261134162fb223c5723d6b6613589ddadc055a24f98","url":"https://aka.doubaocdn.com/s/h5Ql4vVoYW"},
+  {"path":"img/src/1ad284565e18bc36.webp","size":4964,"sha256":"32a78b42d1219a535094bf768b09a1e3f311617b8979013b11a3e3a05b792b9f","url":"https://aka.doubaocdn.com/s/jwOrmtw34h"},
+  {"path":"img/src/1b94842be40aceb6.webp","size":5620,"sha256":"d0368a3888699b58377bbeefd104cc6d53ebbe7d9d1ae886474deed56cc65a7d","url":"https://aka.doubaocdn.com/s/T3Fqn3ENVw"},
+  {"path":"img/src/1ceddfca40381fdf.webp","size":7352,"sha256":"2a1ede4583277110c412f3b20bc716a4605006b939e4a3dcdcc6b77bf63f7a52","url":"https://aka.doubaocdn.com/s/rPg1YN6e1b"},
+  {"path":"img/src/23dffb8567eeba8b.webp","size":4308,"sha256":"070b422a7f4ae34d7a1a5a73f54754e0a069d23ebb643c675c37098c8c3432dc","url":"https://aka.doubaocdn.com/s/MFsFl3GJW4"},
+  {"path":"img/src/280a79226d489410.webp","size":10010,"sha256":"91c54dae77550a4e96695394c0c43540d0966105b402ddf32c937258f492a427","url":"https://aka.doubaocdn.com/s/2UExV9IVcS"},
+  {"path":"img/src/2cc3c1f4eb43f092.webp","size":7636,"sha256":"ec977b4ac73a08d43e1da0250a4e20a0ddf48e3e51781d897cb7460a4781c352","url":"https://aka.doubaocdn.com/s/TFFQJGVdL9"},
+  {"path":"img/src/2d21ba2d33743ea5.webp","size":6000,"sha256":"abc17ee2a4d8c5fccc668d9aadfe8835732dc66d78bcf04b7e68f5d47d7501ac","url":"https://aka.doubaocdn.com/s/5hjAVTJCE5"},
+  {"path":"img/src/2d61dbe6f5d12a63.webp","size":5868,"sha256":"52b68c949ce74d03be8f9c8cd346b327a4052c6c724c363f0d277b3b06c079e0","url":"https://aka.doubaocdn.com/s/AA0j9HGX0f"},
+  {"path":"img/src/33a4b0b41b2e93c2.webp","size":5882,"sha256":"c5814a8ad63f3d735ff4bba10fe534dcf8e04379bd8d34547dafe33dbe62adb9","url":"https://aka.doubaocdn.com/s/WHWFlUG02D"},
+  {"path":"img/src/340bf812454c4d8e.webp","size":5962,"sha256":"00d12fa3bd4d0a17471748865ad0ed87a37c2f7f244c4cdca6e8065726cfaeea","url":"https://aka.doubaocdn.com/s/aKea2KCpj1"},
+  {"path":"img/src/34ac0973d851b3fb.webp","size":6332,"sha256":"97bc42bc93a59de9838237d2a03d4ffac7be103256efc6047feaa1298ed55645","url":"https://aka.doubaocdn.com/s/WUeDDzJY9r"},
+  {"path":"img/src/43944f666b20c9d9.webp","size":4844,"sha256":"1ba5f302c8e3a407fb8557fac50b0249b39dad6d17385cd3d7cbf88a54f7b9d4","url":"https://aka.doubaocdn.com/s/phhoXUdhi7"},
+  {"path":"img/src/47e9e1719ab44dc8.webp","size":6388,"sha256":"f5280d10853540b4a555800fc2e00ca0aedfd9e900601a0d5697568a7d61745f","url":"https://aka.doubaocdn.com/s/C4AUTvoJbI"},
+  {"path":"img/src/4a59e0bab0531619.webp","size":4750,"sha256":"a17b299377fb5acece07ec13ad48756a1296f80f89ffccaacfc364049e8d85d5","url":"https://aka.doubaocdn.com/s/uRJUBGnUjh"},
+  {"path":"img/src/4af75c55320740f2.webp","size":7220,"sha256":"7b7987ab5c8d3204fb95b6974cc585d5218e016f34f16230a7e70371f820293d","url":"https://aka.doubaocdn.com/s/IO458YMCOT"},
+  {"path":"img/src/4b29a7e3a575344d.webp","size":6850,"sha256":"d248368845d742940cd88047304b5677eb366a80ad22e230eb55507a4920d654","url":"https://aka.doubaocdn.com/s/m4Dv85RN8o"},
+  {"path":"img/src/4d6bb006c7796a60.webp","size":6016,"sha256":"9936bd205b8b1025c539ee0040fc37f5f54a133937b66e785a36562b4a461eef","url":"https://aka.doubaocdn.com/s/USG7dM2LgT"},
+  {"path":"img/src/4dab0f82abf6c66b.webp","size":5710,"sha256":"bb89e06ee58a5a41234a1a7520768f33dbce9b9fe792dd4769e052de44d5d7fb","url":"https://aka.doubaocdn.com/s/JaaDNTyjxZ"},
+  {"path":"img/src/556e5c24eeafd01d.webp","size":9348,"sha256":"a7579838745a7f277bb1bc7a9680225e5d1082aa7fb70263ffa7fc0a841cc8c2","url":"https://aka.doubaocdn.com/s/JMjafI3BY4"},
+  {"path":"img/src/5e74ec97da85a501.webp","size":5102,"sha256":"f4c36a47b4cb3d2d10bd9ec24d4c6223a8159b699c1376f9eac81affd7d31286","url":"https://aka.doubaocdn.com/s/vBd7yfVgPi"},
+  {"path":"img/src/68a5556444707784.webp","size":6574,"sha256":"e903ff6904b8d4d4c81a7502da5bb50674fa8928bed8f1bcf461b211aad85698","url":"https://aka.doubaocdn.com/s/BWnA4HTidb"},
+  {"path":"img/src/68d766f1737699d7.webp","size":5362,"sha256":"c297f6dcb8a94d7e550ec09f6003a787f5d1a53810d9d1669c9da7b04417e14e","url":"https://aka.doubaocdn.com/s/bulzgjqlJf"},
+  {"path":"img/src/6b68d775732b7541.webp","size":6276,"sha256":"9c14ff16831dff11d3c4bd230f6a18cc419c10a28c87ffad913ad26b0f1e2eb2","url":"https://aka.doubaocdn.com/s/DhrUWy6pIu"},
+  {"path":"img/src/7122fca26ed67458.webp","size":6108,"sha256":"eb0e01c0d901d245fffdc959ebecce25d9bc591b76276baec0bf0163608aac09","url":"https://aka.doubaocdn.com/s/SK3JCEvoUl"},
+  {"path":"img/src/798b987a7babbdaa.webp","size":6002,"sha256":"328ab5dfe37773cc42377836d4941a1d5aea7880d42e286307c0a718b1f87655","url":"https://aka.doubaocdn.com/s/wixwWiqeSC"},
+  {"path":"img/src/79f76be276f78fcf.webp","size":7082,"sha256":"291cf9c9576d1be310121aa324492ae91eba2a4a8d1014d8a64911b4eca9dc65","url":"https://aka.doubaocdn.com/s/F5pczMOxzX"},
+  {"path":"img/src/7e82aaa254f3a981.webp","size":6626,"sha256":"61ff0b97755aed1d088cc0c363196a2d26d1c44da79fc69f5b2e698472517d39","url":"https://aka.doubaocdn.com/s/sA3L57isyi"},
+  {"path":"img/src/86491c6a06fd4b98.webp","size":8000,"sha256":"5fc6163cdd247f2d1398664d556134161028320c98a3242e8396600ae5a1e5ec","url":"https://aka.doubaocdn.com/s/Wtu1r03qeP"},
+  {"path":"img/src/895bcdd416508569.webp","size":6600,"sha256":"8012b4a71952d695f20a5ea918e8a2bfb83927fbbeb34232ae46e6e22715b180","url":"https://aka.doubaocdn.com/s/SNP0RtXfmh"},
+  {"path":"img/src/8d4aa28a737c833b.webp","size":9234,"sha256":"cd5372791221d4364881f574e92a7b23a4710dba2d996b676d9f4b9d7368bce5","url":"https://aka.doubaocdn.com/s/qNOVgOE8Mr"},
+  {"path":"img/src/9029e99340bfc45d.webp","size":8734,"sha256":"43241dce64a7cbbbf50ebbaf235bf831981ea89d880e6a8eb61d4c885b48c8a9","url":"https://aka.doubaocdn.com/s/P1UXGw8HpF"},
+  {"path":"img/src/918fd6884c5c550b.webp","size":6024,"sha256":"58809591cfb4363bc9914eb647284e2a83161e76840b1b9e3f0c2562fd7dbec6","url":"https://aka.doubaocdn.com/s/qRVzUtNAVO"},
+  {"path":"img/src/96df468b8e4b2c4b.webp","size":7856,"sha256":"ab3c6f54ae3d37057f3d77ce4090cb089b9088eca0f9f1ce1b20b6357740f58a","url":"https://aka.doubaocdn.com/s/dOc65FCWkl"},
+  {"path":"img/src/98af2b3643d099a0.webp","size":9678,"sha256":"2427cedc196dd9dcd6c8d1ae04a264afbd3e3fd7f6782d18ca5deb5d655bf4a6","url":"https://aka.doubaocdn.com/s/W3MBYVVhlH"},
+  {"path":"img/src/9a741d03454f044b.webp","size":14348,"sha256":"07197dd4b195cf4c3d072c334b25e7e67d5ad211421fb0a509742c38d26f08fb","url":"https://aka.doubaocdn.com/s/fC5YBvleaK"},
+  {"path":"img/src/9b54e2ad6bb7fda3.webp","size":6932,"sha256":"bb3f1d0660c34381b47b739e7f84ebaec7d84a7f79176900a62d49da0b06912b","url":"https://aka.doubaocdn.com/s/FiS023sYF7"},
+  {"path":"img/src/9c0465c3f0a53a04.webp","size":7764,"sha256":"db03b3a7105fb30070b24a5211dc046ede1df06129d1ae92efc9ed3874d4bf49","url":"https://aka.doubaocdn.com/s/uDa3xwjVAQ"},
+  {"path":"img/src/a1a81cae45a4e62b.webp","size":6530,"sha256":"9c038ef78ae7f24f516dbe9ccb3cf4dc2c36f7a7cf53952e7564036d087e2f49","url":"https://aka.doubaocdn.com/s/ki5k8elvVm"},
+  {"path":"img/src/a272b7dc95486d70.webp","size":7260,"sha256":"88084b76e528c017a156f301ccc24d4539c757e95c216d01b05d4d9a63ada690","url":"https://aka.doubaocdn.com/s/jvO486rXxm"},
+  {"path":"img/src/a3fb31a359803fe4.webp","size":6204,"sha256":"4659719b4af518d320c5cf4455c5ea4fc863f698066d0da537d15030c97df124","url":"https://aka.doubaocdn.com/s/8L1EnrW05F"},
+  {"path":"img/src/a887924198dcff25.webp","size":6824,"sha256":"e3a849a806b7cacbd1c9f593bba173f8aecf5f7c87a582d9d4a73906e3a00bee","url":"https://aka.doubaocdn.com/s/UEvPyUywj4"},
+  {"path":"img/src/aa82ebead7432d21.webp","size":7048,"sha256":"05e8675d6ec867bfba2beeb43baad507489bad45e8c53d80617ee1e11210ae58","url":"https://aka.doubaocdn.com/s/VhUvIk1mMk"},
+  {"path":"img/src/aac0fc4257d42516.webp","size":6316,"sha256":"f7c48c57dd3f28c35a6852527cf5bdff593249ba06cb5a220428e74a728da667","url":"https://aka.doubaocdn.com/s/lK8dVTpdlY"},
+  {"path":"img/src/ac4c333d6a37b8a0.webp","size":5618,"sha256":"ab02263e322a53807d278b2678973386f65dcdca79cab1130b86214f13e1d2c2","url":"https://aka.doubaocdn.com/s/KPaMdNJWVK"},
+  {"path":"img/src/adfe426879012c25.webp","size":7210,"sha256":"a2ffca9d7b490e56476b78b99d9603faf3a923a934cb5caa161cef02adf76a6b","url":"https://aka.doubaocdn.com/s/J300UEG7RZ"},
+  {"path":"img/src/ae439887d9dea10b.webp","size":6030,"sha256":"0bb1d4f332b646807de8d4b71a80a77556b6d06cea752c9a9e150d51834c37f2","url":"https://aka.doubaocdn.com/s/4BhUbWaZOC"},
+  {"path":"img/src/af0a1fd51977974b.webp","size":6852,"sha256":"2f00907dcd30f31c9afde2a7057e9c507da8c9d8bce195b6820c6c6e2294c98b","url":"https://aka.doubaocdn.com/s/dCVC3wsgHP"},
+  {"path":"img/src/b5cbfacaac1be75d.webp","size":6374,"sha256":"43fb80bf491845b21b19ac303253c1d2363828f286f2441b77c3e4cafc4f6d42","url":"https://aka.doubaocdn.com/s/MMZhYUmlWa"},
+  {"path":"img/src/c33078e97de2852e.webp","size":5042,"sha256":"6cfc978873452e92d485734ddd2704db5451cb264bdb66cb9f361d20a6e54c8f","url":"https://aka.doubaocdn.com/s/Sg87Mnbu0D"},
+  {"path":"img/src/c9606a381e182ccd.webp","size":6436,"sha256":"4b6c3d852f8d55d8e54dddabe9d1780b22bb36001f6ea681e5a5c9d6ae18d391","url":"https://aka.doubaocdn.com/s/K2HVB2TbSi"},
+  {"path":"img/src/cc73823080ffe7ee.webp","size":5510,"sha256":"e85f0b62041bbbb555143ff496177ad805cfc40399a0ba822717374193beef7b","url":"https://aka.doubaocdn.com/s/s4YduRWKlg"},
+  {"path":"img/src/d030100a9c40825c.webp","size":5292,"sha256":"42ccbbc85ef4d7a95df0f8fae629f19b24d36f85099e2059511ee61d85813da2","url":"https://aka.doubaocdn.com/s/PzubxCnx0S"},
+  {"path":"img/src/d33f05191a58b4a4.webp","size":5146,"sha256":"c3c7e0e64dd77e354dc3a29b979ffa884df16ab58b4c66951dbefd8a704d75cb","url":"https://aka.doubaocdn.com/s/HJh1Xh13HG"},
+  {"path":"img/src/d609e8f42f51f964.webp","size":7430,"sha256":"5562780be4f295f64fe312e356e63594248d9a666653792550e2762fa9a46b06","url":"https://aka.doubaocdn.com/s/CTFpm8ALUt"},
+  {"path":"img/src/d9cc91e87601f15f.webp","size":10268,"sha256":"dbebb66d318f118269e8506644fbadd915085d5ab339103807fecdd8c38c6269","url":"https://aka.doubaocdn.com/s/F3SaXCZyY2"},
+  {"path":"img/src/db49aa785f46470f.webp","size":5014,"sha256":"b27a476adcc09dfb4462d557b97d41905a6087d0976636b219d2412e8e1ffb7d","url":"https://aka.doubaocdn.com/s/RD9bfdfjUN"},
+  {"path":"img/src/dbdd7812aab611cc.webp","size":6886,"sha256":"010e826ce3b70db0c5d8a367a04d1c652bb1a97114639889ae0ba20a0792bcfc","url":"https://aka.doubaocdn.com/s/yLR1HPaT0B"},
+  {"path":"img/src/e2a9d112d9bbf57d.webp","size":5552,"sha256":"3c354449ebf52c5142c58d36ac456b7a32d3a68e6f258cbc17fe12822b81c8fe","url":"https://aka.doubaocdn.com/s/nhxoYUS1Iy"},
+  {"path":"img/src/e433d0c60d4f1e5c.webp","size":6804,"sha256":"936c59eb9cffa9e38a639e63ea87082c505ff86627c7bb5411655ff817492229","url":"https://aka.doubaocdn.com/s/WO3iQwSewh"},
+  {"path":"img/src/e60663d122616b11.webp","size":9032,"sha256":"2ec33f8cc41a54cb5465c5aae917498e7ce7e462c20bca76cf3c153d0a697f5c","url":"https://aka.doubaocdn.com/s/0KwJqqNnGU"},
+  {"path":"img/src/e8613240c5f3ac3c.webp","size":6442,"sha256":"94629b62ea9dad7f8c7ac07e9fac928e523e6d0b2c0b37bc02a510171402001c","url":"https://aka.doubaocdn.com/s/PPGjB57QJc"},
+  {"path":"img/src/e88bb9c335982779.webp","size":5898,"sha256":"c893ee27bf843a32b033b143f32011d938f344dcb07ad6570b05bfc7b9b08acf","url":"https://aka.doubaocdn.com/s/4XINbKTIvJ"},
+  {"path":"img/src/e890a7cd9842de52.webp","size":7302,"sha256":"bd2ca6169de9c4cb31537c1b2f4b86498aa373942afb1705a1d0be78977d2470","url":"https://aka.doubaocdn.com/s/LOyUgnYSX9"},
+  {"path":"img/src/eb55d1e6470d24fd.webp","size":5384,"sha256":"2d1928803512e6fbf684026eaeaa0f13cc5ac50433c2493f2a2748d8e96d150e","url":"https://aka.doubaocdn.com/s/AWB5bXUQYc"},
+  {"path":"img/src/ed894bd3c0ca4a58.webp","size":6240,"sha256":"3dae5dd15fb1dac43c70a37f5efd2b33d49b54b64408bef70c822951e72f30a0","url":"https://aka.doubaocdn.com/s/WZLjvsk2cc"},
+  {"path":"img/src/f18cc8e30cbce8d1.webp","size":8806,"sha256":"962fc1ab892c4b7ac41197fcd65b5947d2ca2af9fa202a60567ca49f95b6b1b3","url":"https://aka.doubaocdn.com/s/CQLp7l30nm"},
+  {"path":"img/src/f3f2cceeb062268f.webp","size":6276,"sha256":"f093fa7cb1fa11ed0c29be4e0ed5dc1d218e8bb398970fdda299f1d6c3850be7","url":"https://aka.doubaocdn.com/s/ZYIo4ypbeH"},
+  {"path":"img/src/f458bdad953a546b.webp","size":5962,"sha256":"ad55a0009e45df20c0909ccb519a4eb1aa4c5335726d6a88cb5d95e79459c94b","url":"https://aka.doubaocdn.com/s/LNAkaHtwPf"},
+  {"path":"img/src/f9a9b7a88990c4d1.webp","size":8576,"sha256":"c238a3ab4a6c815e063b52c1ba409afcf8c976aa8ece5d22fb34e2a0afff5f81","url":"https://aka.doubaocdn.com/s/sU96WewBES"},
+  {"path":"img/src/fc0be6df26826e2f.webp","size":6388,"sha256":"171e9ebf71cce9bbfa0485abce7f58a21fe8fd219aa779c4227029d134279dcb","url":"https://aka.doubaocdn.com/s/YbmBYTX0zB"}
  ],
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.7.41.1.zip",
-   "size": 2354066,
-   "sha256": "3af8ddff25712729f6218eeccade784a9b8ab0afceb868c12042a6df5884d1ef",
-   "url": "https://aka.doubaocdn.com/s/UipRPewE8b",
+   "path": "web-bundle-1.7.41.2.zip",
+   "size": 2631699,
+   "sha256": "b63d9d3cbdbe4e0323c929225a429f2ae45e42cf9bf16667b560ef44fc7c244c",
+   "url": "https://aka.doubaocdn.com/s/VVxiLsNGyy",
    "all": true,
    "files": [
     "data.js",
+    "img/src/0223a53d26ac206c.webp",
     "img/src/06897e74d6a338ac.webp",
+    "img/src/0a4047f6bdc13ca6.webp",
+    "img/src/0babd8894634e4c5.webp",
+    "img/src/0f6bcb611fc2a8b7.webp",
     "img/src/144848ff23ab2d99.webp",
+    "img/src/150f04e37bcf61e8.webp",
+    "img/src/1ad284565e18bc36.webp",
     "img/src/1b94842be40aceb6.webp",
     "img/src/1ceddfca40381fdf.webp",
+    "img/src/23dffb8567eeba8b.webp",
     "img/src/280a79226d489410.webp",
     "img/src/2cc3c1f4eb43f092.webp",
+    "img/src/2d21ba2d33743ea5.webp",
+    "img/src/2d61dbe6f5d12a63.webp",
     "img/src/33a4b0b41b2e93c2.webp",
+    "img/src/340bf812454c4d8e.webp",
     "img/src/34ac0973d851b3fb.webp",
+    "img/src/43944f666b20c9d9.webp",
     "img/src/47e9e1719ab44dc8.webp",
     "img/src/4a59e0bab0531619.webp",
     "img/src/4af75c55320740f2.webp",
@@ -266,28 +121,56 @@
     "img/src/4d6bb006c7796a60.webp",
     "img/src/4dab0f82abf6c66b.webp",
     "img/src/556e5c24eeafd01d.webp",
+    "img/src/5e74ec97da85a501.webp",
+    "img/src/68a5556444707784.webp",
+    "img/src/68d766f1737699d7.webp",
+    "img/src/6b68d775732b7541.webp",
     "img/src/7122fca26ed67458.webp",
+    "img/src/798b987a7babbdaa.webp",
     "img/src/79f76be276f78fcf.webp",
+    "img/src/7e82aaa254f3a981.webp",
+    "img/src/86491c6a06fd4b98.webp",
     "img/src/895bcdd416508569.webp",
     "img/src/8d4aa28a737c833b.webp",
+    "img/src/9029e99340bfc45d.webp",
+    "img/src/918fd6884c5c550b.webp",
+    "img/src/96df468b8e4b2c4b.webp",
     "img/src/98af2b3643d099a0.webp",
     "img/src/9a741d03454f044b.webp",
     "img/src/9b54e2ad6bb7fda3.webp",
     "img/src/9c0465c3f0a53a04.webp",
+    "img/src/a1a81cae45a4e62b.webp",
+    "img/src/a272b7dc95486d70.webp",
     "img/src/a3fb31a359803fe4.webp",
     "img/src/a887924198dcff25.webp",
     "img/src/aa82ebead7432d21.webp",
+    "img/src/aac0fc4257d42516.webp",
+    "img/src/ac4c333d6a37b8a0.webp",
     "img/src/adfe426879012c25.webp",
+    "img/src/ae439887d9dea10b.webp",
     "img/src/af0a1fd51977974b.webp",
+    "img/src/b5cbfacaac1be75d.webp",
+    "img/src/c33078e97de2852e.webp",
+    "img/src/c9606a381e182ccd.webp",
+    "img/src/cc73823080ffe7ee.webp",
     "img/src/d030100a9c40825c.webp",
+    "img/src/d33f05191a58b4a4.webp",
     "img/src/d609e8f42f51f964.webp",
     "img/src/d9cc91e87601f15f.webp",
     "img/src/db49aa785f46470f.webp",
     "img/src/dbdd7812aab611cc.webp",
+    "img/src/e2a9d112d9bbf57d.webp",
     "img/src/e433d0c60d4f1e5c.webp",
+    "img/src/e60663d122616b11.webp",
+    "img/src/e8613240c5f3ac3c.webp",
     "img/src/e88bb9c335982779.webp",
+    "img/src/e890a7cd9842de52.webp",
     "img/src/eb55d1e6470d24fd.webp",
+    "img/src/ed894bd3c0ca4a58.webp",
     "img/src/f18cc8e30cbce8d1.webp",
+    "img/src/f3f2cceeb062268f.webp",
+    "img/src/f458bdad953a546b.webp",
+    "img/src/f9a9b7a88990c4d1.webp",
     "img/src/fc0be6df26826e2f.webp"
    ]
   }
