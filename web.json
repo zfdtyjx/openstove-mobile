@@ -1,16 +1,30 @@
 {
- "webVersion": "1.7.45.1",
+ "webVersion": "1.7.45.2",
  "minAppVersion": "1.7.45",
  "baselineVersion": "1.7.45",
- "compatibleBaselines": [],
- "notes": "新增7道泡椒凤爪详细配比版（村驴/拾得美味/皮蛋瘦肉粥/韦哥美食/司徒南/阿枫美食/刘师门），全部带AI菜品图",
- "totalSize": 7965507,
+ "compatibleBaselines": [
+  "1.7.45.1"
+ ],
+ "notes": "新增26道抖音详细配比版：红烧鱼/清蒸鲈鱼/糖醋里脊/京酱肉丝/木须肉/干煸豆角/酸辣土豆丝/醋溜白菜/西红柿炒蛋/手撕包菜，关键调料精确到克",
+ "totalSize": 8619723,
  "files": [
   {
    "path": "data.js",
-   "size": 7632815,
-   "sha256": "8a381beba2b89b99bd006c1fbcafc81ac94c78718f361a9f68237d8a3cd7a645",
-   "url": "https://aka.doubaocdn.com/s/sMgoUUjhPD"
+   "size": 7685315,
+   "sha256": "ebf3456cc1eb6c264750e50bf9cd48dd1cfed93c674011e509f570851912d095",
+   "url": "https://aka.doubaocdn.com/s/nO5gVbUx7g"
+  },
+  {
+   "path": "img/src/213c450e745ff93e.webp",
+   "size": 45126,
+   "sha256": "582c3ffa8a16061171a469a6d20027f506c3e1fe6e3aa9d0c8e3d9391c813e37",
+   "url": "https://aka.doubaocdn.com/s/xpefRxFv3U"
+  },
+  {
+   "path": "img/src/26435d4dfbf183ef.webp",
+   "size": 46282,
+   "sha256": "82c61e7326399beaf7870b679bf542e20585dccad3bc9ea2f9a7d0217f7f3952",
+   "url": "https://aka.doubaocdn.com/s/0e8LL2h7wI"
   },
   {
    "path": "img/src/2a3925fb78b93455.webp",
@@ -19,10 +33,106 @@
    "url": "https://aka.doubaocdn.com/s/LNQwpded6m"
   },
   {
+   "path": "img/src/305d2adb1d3866d6.webp",
+   "size": 5374,
+   "sha256": "377e83fe8e16b4f1f4c567241cffb53706a99a83de50bdf3868ac455238fef63",
+   "url": "https://aka.doubaocdn.com/s/WV7M47PYHs"
+  },
+  {
+   "path": "img/src/3312a5d1b8c0248e.webp",
+   "size": 6472,
+   "sha256": "79ac6b023bf405692091d5d8a00dfd1ca62ff83e67210bdbf5bced384cb9ee07",
+   "url": "https://aka.doubaocdn.com/s/BbF0v1qnGA"
+  },
+  {
+   "path": "img/src/3ba3c4b1ea65c23d.webp",
+   "size": 4958,
+   "sha256": "977acf7c194b13bc97f11d7d1168bf19b0735cf903c119da6f1185763283a36c",
+   "url": "https://aka.doubaocdn.com/s/rRQNHbOaIQ"
+  },
+  {
+   "path": "img/src/3cb40b90284cd60e.webp",
+   "size": 34040,
+   "sha256": "5bf4d7d2fe3f4171caa6e193d2b478e4bb251653ec2425845f6fade480c541ec",
+   "url": "https://aka.doubaocdn.com/s/WbL3TSy7yl"
+  },
+  {
+   "path": "img/src/3f217661f8b31397.webp",
+   "size": 7666,
+   "sha256": "80c5f287079087cd56810af594992ad040937931b273832be9273e72ba87f895",
+   "url": "https://aka.doubaocdn.com/s/KccdZU4JRD"
+  },
+  {
+   "path": "img/src/3f6edd453f4ff68a.webp",
+   "size": 62626,
+   "sha256": "f1ddd815ef693e0156af2d127e265fc2aafa2e9533aca238793a096cfe0287c9",
+   "url": "https://aka.doubaocdn.com/s/cV8Uc8ZsQL"
+  },
+  {
+   "path": "img/src/486d15c93d6cdece.webp",
+   "size": 7536,
+   "sha256": "d57e15f0464da142043a95ea65d6cd206600f95b42713bf155fc344b3b727665",
+   "url": "https://aka.doubaocdn.com/s/kocb30GmnE"
+  },
+  {
+   "path": "img/src/4cf25653febd008a.webp",
+   "size": 5374,
+   "sha256": "377e83fe8e16b4f1f4c567241cffb53706a99a83de50bdf3868ac455238fef63",
+   "url": "https://aka.doubaocdn.com/s/UbBnsh7kzG"
+  },
+  {
+   "path": "img/src/65fd41b9f02b3c85.webp",
+   "size": 46282,
+   "sha256": "82c61e7326399beaf7870b679bf542e20585dccad3bc9ea2f9a7d0217f7f3952",
+   "url": "https://aka.doubaocdn.com/s/8svsvrwiOC"
+  },
+  {
+   "path": "img/src/6b6b08c259f0dcf0.webp",
+   "size": 31568,
+   "sha256": "a3a2d8bf1d34c0db0e19b48dbf24291d47cc3beb661fb4dd7f2274965a47a4d0",
+   "url": "https://aka.doubaocdn.com/s/4494XRWCIC"
+  },
+  {
+   "path": "img/src/70370eadde522d0d.webp",
+   "size": 4958,
+   "sha256": "977acf7c194b13bc97f11d7d1168bf19b0735cf903c119da6f1185763283a36c",
+   "url": "https://aka.doubaocdn.com/s/OrmSHmOwPg"
+  },
+  {
+   "path": "img/src/815d65f908d2b675.webp",
+   "size": 34040,
+   "sha256": "5bf4d7d2fe3f4171caa6e193d2b478e4bb251653ec2425845f6fade480c541ec",
+   "url": "https://aka.doubaocdn.com/s/SBNv8Jqtu5"
+  },
+  {
+   "path": "img/src/87e26f94ef0c511b.webp",
+   "size": 4958,
+   "sha256": "977acf7c194b13bc97f11d7d1168bf19b0735cf903c119da6f1185763283a36c",
+   "url": "https://aka.doubaocdn.com/s/1cUxrIhq7S"
+  },
+  {
+   "path": "img/src/87fd7effd3f9d09b.webp",
+   "size": 7536,
+   "sha256": "d57e15f0464da142043a95ea65d6cd206600f95b42713bf155fc344b3b727665",
+   "url": "https://aka.doubaocdn.com/s/VqVSrhUUaC"
+  },
+  {
+   "path": "img/src/8df1e14e3e491fba.webp",
+   "size": 3912,
+   "sha256": "9a89f3cefabb741561a416ad26e5f7c760529a60757a000b86f4cc7ce282ade1",
+   "url": "https://aka.doubaocdn.com/s/cGLPvpjEqq"
+  },
+  {
    "path": "img/src/95c160c22f4ea192.webp",
    "size": 52624,
    "sha256": "ae2ce2993bbefa37306476510625a922857792c17b65249d7b7dc1d7004d322d",
    "url": "https://aka.doubaocdn.com/s/nb8PBwg9d3"
+  },
+  {
+   "path": "img/src/9e1aee895dc51810.webp",
+   "size": 31568,
+   "sha256": "a3a2d8bf1d34c0db0e19b48dbf24291d47cc3beb661fb4dd7f2274965a47a4d0",
+   "url": "https://aka.doubaocdn.com/s/SMqfNr4kHV"
   },
   {
    "path": "img/src/a51878e1700e5c8b.webp",
@@ -31,16 +141,64 @@
    "url": "https://aka.doubaocdn.com/s/i3o4ukbt41"
   },
   {
+   "path": "img/src/a6ccfd4b4a8f9f2d.webp",
+   "size": 26696,
+   "sha256": "3e09548804800e0b8a11cdbca79a139a310b12cc2bfe09ddd5ea18b21d6dec03",
+   "url": "https://aka.doubaocdn.com/s/VCSsjUGFWc"
+  },
+  {
    "path": "img/src/a9eb427653c9eca7.webp",
    "size": 56852,
    "sha256": "f799f53b13b55abe688d778b9d99ef537b7816cd838b0c0eaf77c8d2899b62c6",
    "url": "https://aka.doubaocdn.com/s/3QnL9S4vPh"
   },
   {
+   "path": "img/src/ac4e9ab95bbbcf5f.webp",
+   "size": 37892,
+   "sha256": "1155fc36257f3d50a82815ead9a45faadd42e807fb019ffbb29af2536eb79975",
+   "url": "https://aka.doubaocdn.com/s/Syn4SocsyD"
+  },
+  {
    "path": "img/src/b3149446d06a39cd.webp",
    "size": 34890,
    "sha256": "c7f133ee917bda0c473ddbffee6672e2983a718298df1682f1ee443b14f7d348",
    "url": "https://aka.doubaocdn.com/s/vfHIBqcqWA"
+  },
+  {
+   "path": "img/src/c2fc5fd321fa501e.webp",
+   "size": 5374,
+   "sha256": "377e83fe8e16b4f1f4c567241cffb53706a99a83de50bdf3868ac455238fef63",
+   "url": "https://aka.doubaocdn.com/s/XQXemi8oH3"
+  },
+  {
+   "path": "img/src/c780bf519d22f6f3.webp",
+   "size": 26696,
+   "sha256": "3e09548804800e0b8a11cdbca79a139a310b12cc2bfe09ddd5ea18b21d6dec03",
+   "url": "https://aka.doubaocdn.com/s/koUwUZXonP"
+  },
+  {
+   "path": "img/src/c78de6b7742cd461.webp",
+   "size": 37892,
+   "sha256": "1155fc36257f3d50a82815ead9a45faadd42e807fb019ffbb29af2536eb79975",
+   "url": "https://aka.doubaocdn.com/s/67woNARPla"
+  },
+  {
+   "path": "img/src/dc9227f68623f4f8.webp",
+   "size": 26696,
+   "sha256": "3e09548804800e0b8a11cdbca79a139a310b12cc2bfe09ddd5ea18b21d6dec03",
+   "url": "https://aka.doubaocdn.com/s/UIgp9PMu7x"
+  },
+  {
+   "path": "img/src/eefb9aae297f9c22.webp",
+   "size": 3912,
+   "sha256": "9a89f3cefabb741561a416ad26e5f7c760529a60757a000b86f4cc7ce282ade1",
+   "url": "https://aka.doubaocdn.com/s/ZRYfgJE1FD"
+  },
+  {
+   "path": "img/src/f1c2aa4fbade3d9e.webp",
+   "size": 46282,
+   "sha256": "82c61e7326399beaf7870b679bf542e20585dccad3bc9ea2f9a7d0217f7f3952",
+   "url": "https://aka.doubaocdn.com/s/tCDrBiLHtR"
   },
   {
    "path": "img/src/fbe3048e202a24f7.webp",
@@ -58,18 +216,44 @@
  "delete": [],
  "bundles": [
   {
-   "path": "web-bundle-1.7.45.1.zip",
-   "size": 2460037,
-   "sha256": "5eebc09161b58eca4fecb76ad585d6adb65e87824a4633e82f7b8951bc963452",
-   "url": "https://aka.doubaocdn.com/s/HrHpXF14Lu",
+   "path": "web-bundle-1.7.45.2.zip",
+   "size": 3075592,
+   "sha256": "6daeabc89a777e95e6673c5a761f85dc81f9d7d67badf7610ac5b4911a985f46",
+   "url": "https://aka.doubaocdn.com/s/Vvrzg7RxW9",
    "all": true,
    "files": [
     "data.js",
+    "img/src/213c450e745ff93e.webp",
+    "img/src/26435d4dfbf183ef.webp",
     "img/src/2a3925fb78b93455.webp",
+    "img/src/305d2adb1d3866d6.webp",
+    "img/src/3312a5d1b8c0248e.webp",
+    "img/src/3ba3c4b1ea65c23d.webp",
+    "img/src/3cb40b90284cd60e.webp",
+    "img/src/3f217661f8b31397.webp",
+    "img/src/3f6edd453f4ff68a.webp",
+    "img/src/486d15c93d6cdece.webp",
+    "img/src/4cf25653febd008a.webp",
+    "img/src/65fd41b9f02b3c85.webp",
+    "img/src/6b6b08c259f0dcf0.webp",
+    "img/src/70370eadde522d0d.webp",
+    "img/src/815d65f908d2b675.webp",
+    "img/src/87e26f94ef0c511b.webp",
+    "img/src/87fd7effd3f9d09b.webp",
+    "img/src/8df1e14e3e491fba.webp",
     "img/src/95c160c22f4ea192.webp",
+    "img/src/9e1aee895dc51810.webp",
     "img/src/a51878e1700e5c8b.webp",
+    "img/src/a6ccfd4b4a8f9f2d.webp",
     "img/src/a9eb427653c9eca7.webp",
+    "img/src/ac4e9ab95bbbcf5f.webp",
     "img/src/b3149446d06a39cd.webp",
+    "img/src/c2fc5fd321fa501e.webp",
+    "img/src/c780bf519d22f6f3.webp",
+    "img/src/c78de6b7742cd461.webp",
+    "img/src/dc9227f68623f4f8.webp",
+    "img/src/eefb9aae297f9c22.webp",
+    "img/src/f1c2aa4fbade3d9e.webp",
     "img/src/fbe3048e202a24f7.webp",
     "img/src/fe02e6b2c070422a.webp"
    ]
