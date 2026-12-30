@@ -3,7 +3,7 @@
  "minAppVersion": "1.7.47",
  "baselineVersion": "1.7.47",
  "compatibleBaselines": ["1.7.47.1", "1.7.47.2", "1.7.47.3", "1.7.47.4", "1.7.47.5", "1.7.47.6", "1.7.47.7"],
- "notes": "清理 81 条地区名/分类名当菜名的错误菜谱；轻量包改走 jsDelivr 全球 CDN（GitHub/原始 CDN 兜底）",
+ "notes": "清理 81 条地区名/分类名当菜名的错误菜谱；轻量包改由本项目 jsDelivr/GitHub 全球 CDN 托管",
  "totalSize": 5328968,
  "logicalSize": 23990022,
  "files": [
@@ -32,10 +32,10 @@
    "path": "web-bundle-1.7.47.8.zip",
    "size": 5328968,
    "sha256": "fd6b1c0a4a4d632bf82ae8ac2180e71a163a4290b6d6475300ce1e2738b2c3e9",
-   "url": "https://cdn.jsdelivr.net/gh/zfdtyjx/qiusuo-media@main/cdn/openstove/web-bundle-1.7.47.8.zip",
+   "url": "https://cdn.jsdelivr.net/gh/zfdtyjx/openstove-mobile@main/web-bundle-1.7.47.8.zip",
    "urls": [
-    "https://cdn.jsdelivr.net/gh/zfdtyjx/qiusuo-media@main/cdn/openstove/web-bundle-1.7.47.8.zip",
-    "https://raw.githubusercontent.com/zfdtyjx/qiusuo-media/main/cdn/openstove/web-bundle-1.7.47.8.zip",
+    "https://cdn.jsdelivr.net/gh/zfdtyjx/openstove-mobile@main/web-bundle-1.7.47.8.zip",
+    "https://raw.githubusercontent.com/zfdtyjx/openstove-mobile/main/web-bundle-1.7.47.8.zip",
     "https://aka.doubaocdn.com/s/EHAbIToqAH"
    ],
    "all": true,
