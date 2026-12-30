@@ -1,9 +1,18 @@
 {
-  "version": "1.7.47",
-  "versionCode": 63,
-  "versionName": "1.7.47",
-  "url": "https://aka.doubaocdn.com/s/o2K8XXkmdk",
-  "size": 111426358,
-  "sha256": "0d48558a4902d0a133cb9c50c50d80e44d1531ef26c19082d4cf0f8d950f919c",
-  "notes": "修复点击标签「辣椒」显示 468 但列表为 0 的问题：标签筛选统一改为按 searchTags 匹配；补齐 186 张已生成的 AI 菜品图并标注示意，当前全库仅剩 52 条中餐旧占位图（按要求不再继续生成）；标签栏仍为 32 个规范标签、只保留唯一“全部”。全量测试 236/236 通过。"
+  "version": "1.7.48",
+  "versionCode": 64,
+  "versionName": "1.7.48",
+  "url": "https://aka.doubaocdn.com/s/C37aL2ASHn",
+  "size": 114594103,
+  "sha256": "740d61332810bbe7b2c1523e3696df1f1d984c7cbba3f4ec06604b83b7127202",
+  "notes": "修复轻量更新：强制只下载一个 5MB 合并包，去掉逐文件请求；合并包改由 jsDelivr/GitHub 全球 CDN 托管，并支持多镜像回退；内置 1.7.47.8 清理后菜谱集。全量测试 236/236 通过。",
+  "deltas": [
+    {
+      "fromVersion": "1.7.47",
+      "fromSha256": "0d48558a4902d0a133cb9c50c50d80e44d1531ef26c19082d4cf0f8d950f919c",
+      "url": "https://aka.doubaocdn.com/s/k6XAnDfUe8",
+      "size": 7934159,
+      "sha256": "71ae289ed8d4d6d605e6afda6e73115d17aefc9a3b121e7530cf9dfd22678a04"
+    }
+  ]
 }
