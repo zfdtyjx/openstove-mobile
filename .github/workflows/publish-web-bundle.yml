@@ -18,14 +18,7 @@ jobs:
       - name: fetch and verify bundle
         run: |
           set -eux
-          read -r VER URL SHA <<< "$(python3 - <<'PY'
-import json
-m=json.load(open('web.json',encoding='utf-8'))
-b=m['bundles'][0]
-urls=b.get('urls') or [b['url']]
-print(m['webVersion'], urls[-1], b['sha256'])
-PY
-)"
+          read -r VER URL SHA <<< "$(python3 -c "import json; m=json.load(open('web.json',encoding='utf-8')); b=m['bundles'][0]; u=b.get('urls') or [b['url']]; print(m['webVersion'], u[-1], b['sha256'])")"
           echo "ver=$VER url=$URL"
           curl -fL --retry 5 --connect-timeout 20 --max-time 300 -o "web-bundle-${VER}.zip" "$URL"
           echo "${SHA}  web-bundle-${VER}.zip" | sha256sum -c -
@@ -35,5 +28,5 @@ PY
           git config user.name 'openstove-bot'
           git config user.email 'bot@users.noreply.github.com'
           git add -f web-bundle-*.zip
-          git commit -m '发布轻量合并包 $(python3 -c "import json;print(json.load(open(\"web.json\")).get(\"webVersion\",\"\"))" )' || echo nothing
+          git commit -m "发布轻量合并包 $(python3 -c "import json; print(json.load(open('web.json')).get('webVersion',''))")" || echo nothing
           git push
