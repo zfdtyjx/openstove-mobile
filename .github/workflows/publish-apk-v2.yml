@@ -1,0 +1,34 @@
+name: publish-apk-v2
+
+on:
+  push:
+    paths:
+      - 'version.json'
+      - '.github/workflows/publish-apk-v2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download and verify apk
+        run: |
+          set -eux
+          VER=$(python3 -c "import json;m=json.load(open('version.json'));print(m['version'])")
+          SRC=$(python3 -c "import json;m=json.load(open('version.json'));print(m.get('sourceUrl') or m['url'])")
+          SHA=$(python3 -c "import json;m=json.load(open('version.json'));print(m['sha256'])")
+          echo "ver=$VER"
+          curl -fL --retry 5 --connect-timeout 30 --max-time 600 -o "openstove-${VER}.apk" "$SRC"
+          echo "${SHA}  openstove-${VER}.apk" | sha256sum -c -
+      - name: publish release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eux
+          VER=$(python3 -c "import json;print(json.load(open('version.json'))['version'])")
+          gh release view "v${VER}" >/dev/null 2>&1 || gh release create "v${VER}" --title "v${VER}" --notes "OpenStove v${VER}" --target main
+          gh release upload "v${VER}" "openstove-${VER}.apk" --clobber
