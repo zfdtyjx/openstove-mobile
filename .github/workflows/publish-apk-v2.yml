@@ -13,22 +13,33 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - name: download and verify apk
         run: |
           set -eux
-          VER=$(python3 -c "import json;m=json.load(open('version.json'));print(m['version'])")
-          SRC=$(python3 -c "import json;m=json.load(open('version.json'));print(m.get('sourceUrl') or m['url'])")
-          SHA=$(python3 -c "import json;m=json.load(open('version.json'));print(m['sha256'])")
-          echo "ver=$VER"
-          curl -fL --retry 5 --connect-timeout 30 --max-time 600 -o "openstove-${VER}.apk" "$SRC"
-          echo "${SHA}  openstove-${VER}.apk" | sha256sum -c -
+          VER=$(python3 -c "import json;m=json.load(open('version.json',encoding='utf-8'));print(m['version'])")
+          SRC=$(python3 -c "import json;m=json.load(open('version.json',encoding='utf-8'));print(m.get('sourceUrl') or m['url'])")
+          SHA=$(python3 -c "import json;m=json.load(open('version.json',encoding='utf-8'));print(m['sha256'])")
+          SIZE=$(python3 -c "import json;m=json.load(open('version.json',encoding='utf-8'));print(m.get('size') or 0)")
+          echo "ver=$VER sha=$SHA size=$SIZE"
+          ok=0
+          for attempt in 1 2 3; do
+            rm -f "openstove-${VER}.apk"
+            if curl -fL --http1.1 --connect-timeout 20 --speed-limit 5000 --speed-time 30 --retry 4 --retry-all-errors --retry-delay 5 --max-time 1200 -o "openstove-${VER}.apk" "$SRC"; then
+              sz=$(stat -c %s "openstove-${VER}.apk" 2>/dev/null || echo 0)
+              echo "downloaded $sz bytes"
+              if [ "$sz" = "$SIZE" ] && echo "${SHA}  openstove-${VER}.apk" | sha256sum -c -; then ok=1; break; fi
+            fi
+            echo "attempt $attempt failed"; sleep 10
+          done
+          [ "$ok" = "1" ]
       - name: publish release asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -eux
-          VER=$(python3 -c "import json;print(json.load(open('version.json'))['version'])")
+          VER=$(python3 -c "import json;print(json.load(open('version.json',encoding='utf-8'))['version'])")
           gh release view "v${VER}" >/dev/null 2>&1 || gh release create "v${VER}" --title "v${VER}" --notes "OpenStove v${VER}" --target main
           gh release upload "v${VER}" "openstove-${VER}.apk" --clobber
