@@ -1,37 +1,12 @@
 name: publish-apk
 
+# 已废弃：请使用 publish-apk-v2.yml（HTTP/1.1 重试 + 精确大小/SHA-256 校验）。
+# 这里只保留手动入口，避免每次改 version.json 时重复触发旧的易失败流程。
 on:
-  push:
-    paths:
-      - 'version.json'
-      - '.github/workflows/publish-apk.yml'
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
-  publish:
+  notice:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: download and verify apk
-        run: |
-          set -eux
-          read -r VER SRC SHA <<< "$(python3 - <<'PY'
-import json
-m=json.load(open('version.json',encoding='utf-8'))
-print(m['version'], m.get('sourceUrl') or m['url'], m['sha256'])
-PY
-)"
-          echo "ver=$VER"
-          curl -fL --retry 5 --connect-timeout 30 --max-time 600 -o "openstove-${VER}.apk" "$SRC"
-          echo "${SHA}  openstove-${VER}.apk" | sha256sum -c -
-      - name: publish release asset
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -eux
-          VER=$(python3 -c "import json;print(json.load(open('version.json'))['version'])")
-          gh release view "v${VER}" >/dev/null 2>&1 || gh release create "v${VER}" --title "v${VER}" --notes "OpenStove v${VER}" --target main
-          gh release upload "v${VER}" "openstove-${VER}.apk" --clobber
+      - run: echo '请运行 publish-apk-v2.yml：APK 由 GitHub Release 托管为稳定直链。'
