@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-      - name: download and verify apk
+      - name: download and verify apk and optional delta
         run: |
           set -eux
           VER=$(python3 -c "import json;m=json.load(open('version.json',encoding='utf-8'));print(m['version'])")
@@ -35,11 +35,29 @@ jobs:
             echo "attempt $attempt failed"; sleep 10
           done
           [ "$ok" = "1" ]
+          python3 - <<'PY' > /tmp/delta.env
+          import json
+          m=json.load(open('version.json',encoding='utf-8'))
+          d=m.get('deltaUpload') or {}
+          print('DELTA_SRC='+str(d.get('sourceUrl','')))
+          print('DELTA_NAME='+str(d.get('name','')))
+          print('DELTA_SHA='+str(d.get('sha256','')))
+          print('DELTA_SIZE='+str(d.get('size',0)))
+          PY
+          . /tmp/delta.env
+          if [ -n "$DELTA_SRC" ]; then
+            rm -f "$DELTA_NAME"
+            curl -fL --http1.1 --connect-timeout 20 --retry 4 --retry-all-errors --retry-delay 5 --max-time 300 -o "$DELTA_NAME" "$DELTA_SRC"
+            [ "$(stat -c %s "$DELTA_NAME")" = "$DELTA_SIZE" ]
+            echo "${DELTA_SHA}  ${DELTA_NAME}" | sha256sum -c -
+          fi
       - name: publish release asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -eux
           VER=$(python3 -c "import json;print(json.load(open('version.json',encoding='utf-8'))['version'])")
+          . /tmp/delta.env
           gh release view "v${VER}" >/dev/null 2>&1 || gh release create "v${VER}" --title "v${VER}" --notes "OpenStove v${VER}" --target main
           gh release upload "v${VER}" "openstove-${VER}.apk" --clobber
+          if [ -n "$DELTA_NAME" ] && [ -f "$DELTA_NAME" ]; then gh release upload "v${VER}" "$DELTA_NAME" --clobber; fi
